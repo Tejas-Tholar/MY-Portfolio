@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "note": "Auto-collected from public news RSS (last 14 days). Summaries and ATT&CK IDs by Gemini — best-fit mappings of the public reports, not attributions.",
  "places": [
   {
@@ -9,28 +9,28 @@
    "lon": 79,
    "incidents": [
     {
-     "title": "India's free government software has a security flaw that could expose your data to hackers: Why updating i...",
+     "title": "Cyber Fraud का शक होते ही अब एक क्लिक में रुक जाएगा आपके खाते से निकलने वाला पैसा! Reserve Bank of India (RBI) ला रहा है नया Stop Switch Feature. जानिए कैसे काम करेगा ये सुरक्षा कवच और कब से होगा लागू! #CyberFraud #RBI #StopSwitch #bankaccount #UPISafety #BankingNews #ZeeBusiness",
+     "date": "2026-12-01",
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxPeFRTV1JLeUdHbGZUZmZrdHRabGN3WXBBUFAybURfcmpab2NhV1BvenZZTnRPYi13SkVrdjdmSTFOS0xrVlBYTmVrZWtWV3d6NENqM3RrZThpWmlpc25SYkJXX0k3YXhxR09vTVhlaFJLdWJhNERjZVJYRUZiZmdYQXgxU3VzZk5aYUI0Mi1OYmlFbndkMVBHc2ZBLTJmNm0zRDZGNzgwUXUzcW8zbmtWMG41Sm5sQ1BQb2VKQjBCLXo2eHo0cFBRdGctalk3WWNmTGtMcC1FZnJ6aloyUWxHZy1xS1N2MnVGUzY3WThzdHZId0lBMXRNZG9SODJ2dS1tS2E1bENkQ3dxbWxRMGUyVG5FbThhWkV5eGNKYnpBVHhqMEx0ajBXV291c2s2aVZkV1JyYTBwMkRhMUxrTmFBZlpQMG1UTWxjUjEwVWNER0o5UzJXaWlIRUJZTWw5dDdTRWNkeFFPd3poUkF4RWJENnhxb0ZpbDlsVXE4al83TGFhbEJYbGNFeGZRT194T21ZSUZBS1NaU1BqaXBtTi1EaF9LUHV3a1FxMF9nWkQzcHE5SFk1RnFuVUpVVksxXzk3bS1TQnhrUzNBVjZtY0JvN0JyWUFlNjMwT3ZYOWRnU1IwZWJXN3U2WllfN2Rrak1teXVFVmlNVjJZcXpMLU1yRlBSakRYc2t6ZzRmMjFiTnQ2SXBpcmk0eWhmZ2FYWXhvekIwUUYyZzZUcG9yek1xWkdIZnB3SUpkQWNQU3lTRThkckJiVm9WZDNYSEhOZVNoZjdoWGZfMzhlOVg0WlZucWZDOWU4NEpGN25FY1kzc2ZNSGFrY1BhZVgxZUVYMkNoOWhzQ3J6QTU1YkZxYUMxMDg4UUVSeTFCemx3TV9wakZSMTgzNEdXdU1yZXpIeXRId2VrX0I5YjRlTWpBQnl3Zm12SnZSS3FITnQweVc2NUtKWTAzLXZCdHZOV1lBS0FJWEhpbzRkVHlWVG1QaGt0dmVYRGI2dlJ3SUtyQm5FYWRDLTROLXpGTE5zQmJEelo5RnpLa2lLdw?oc=5",
+     "technique": "Phishing",
+     "attack": "T1566"
+    },
+    {
+     "title": "Hackers steal 50,000 AI, cloud keys; India second worst-hit",
+     "date": "2026-12-01",
+     "source": "ET Datacenters",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVY2VGhwQVBhTEdYbEVTa0E1SEY0aFlSYmtWdG1qdTJTMEtQNFREOVRONTJJMXk5aUM0SXdFQlNKTTJfNFVBcEJna2oxSnN4cWs0MzhsRzNzckVmckNVdmdYMlN2M2NqUkc2c21DUFVmUEwtZV9icUZ0WVAtWjA1V1pPQkFTeTZVVW5wdGxIVzloc3NJeUx0RDM4TEFQUGI0QTB1ZnM1VlpoTDBESTJnLTg0OWdPX1FyMWJ6VkNQVEdHRVFPbFRRTVpPcEpySlFSUk5xTDBiNi1VZ9IB3wFBVV95cUxOaWlqWXZwWnFhdmhSY1RTaGRxWFNoYUdCb0xxVlRwWjVUNEdPZG1DaThWN2tRVG0zdmlobUpwcGJTS2M5SzVLajF3RUdqOVNNMHZXOTNxVXMwNkFwMmIySzl6MjFjNDBSNXhRRXhnSnR3UGthdWZ5WTlaaWNmYXJtQXN4amxVZmJDWHRRMmFRa0xUUGlMSS1sd3JvX2tMT1d4R3RtbkZTdVpUX2k1THpVSHE3YnZnakNLallJdmRISWlSclNSTG9BNjFfSFlaR3dHaVhPV2Rpck13TjAzbVVn?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "Hackers steal over 50,000 AI, cloud and payment credentials; India second worst hit",
      "date": "2026-11-30",
-     "source": "Firstpost",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNam5EN09uTGFILVYtOGFwR0JFR0U5TDVzcGlyRy1ORFJCd2xKVTd1Ny1GampiWWVHbGNaMFBBT20xYWxhTUlYU2N4VENHQVBieHVqZzlPenFZNHpOM2VaSXJVbDRiZzJJX3F4WnFuckJNZjlXN1Y0emVrYmg1NXIxMzFFZmZkcjZFSVVzZzhaVlRzYnFOUG41eE5LQVVzX21PR2tyTFVDUU9mMUctNkZqMDFIOVZoU3hHUHMydjhZYVp3b2s4bk9rRG9ta3NyeWU4SkNULU5UbDFNdVZBZlAxVmx5dXdZV2pmWXJ3WkZ6TGVKUHBmLVhHSmFnUjJnUdIBgwJBVV95cUxQRUNaLUF0MFZ6cjNxbnQ2ak9vZlJVR2dxZngyNEJLT1g4STI1UVp5LWlLMU1vdGxNYmRDV3duYWVUd2FHQndrcmRFVThtNXZKcUNnSmdPZEdyS3ZBSGtzTFJoQks4Q1VqVGtsLVVLYjBKdnltZ0ZITzdPTGJhS2ZiSzJkbWF1OG1wMWxSZ2Q2dGs0YUc3bnEwdzB0MVNZV1BIZDZOUnN6bmFDX1NOcWtyd05POHNiWkhQUjl1UzVncHZMaS1ndzM4RjNnenM4TzFZMUpiNGpuemN2VnRSTjBuMERWQUxJQVFJcWg5QnZuQ01fT2VOYmlCdThudmxwd1ZsaEdn?oc=5",
-     "technique": "Exploit Public-Facing Application",
-     "attack": "T1190"
-    },
-    {
-     "title": "Digital India Is Growing Faster Than Digital Safety: Why Every UPI User Is Vulnerable to Cyber Fraud",
-     "date": "2026-11-29",
-     "source": "Dainik Jagran MP CG",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzB1ckxZNGRMTml6LUJzVldSU09WRUxUYXA0S2gtaFRoZmR2ZVh6NGJGRzNnLTZyM0txS3lGbmlzU0w4OU4ySzI2Q0IwYzd4bDcwOEdwYllhV3ZMbFdPZEJFM1F2OGtjX0VRd05rcE9BcWRRQXA2eFRnbjlCS0ZjeDY3bllZX1k1YVFCSEo4OHVQMFZlc1lvQ2xiSGVTMmkycTIzYUtFVjAxaW91clE?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
-    },
-    {
-     "title": "Gujarat Cyber Police Bust ₹8.46 Crore Interstate Cyber Fraud Syndicate, Arrest 13. India's Growing Cyber Fraud Crisis",
-     "date": "2026-11-29",
-     "source": "Inventiva",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFJOQmpTM1JDdV9waHhWT2pZNHUxT2tWTmVTLTJ1cWMzX0lER0RKbzBLejdJM0ViMFVnVGp3NjFZRExkTXZJSHl3azR1cTA1VUJteTl1Y21aVEEyUW96Y2dvZ2VoR3ZLaUtlXy1OSmdPNzZaakdvalMzcTc2dmtuRi1JWmFNeHk5R2E5MWtmdy1mcmhFOWZWS1g1d2Q2WE5Tbnd6bDl5WGRBeUx3UGdhVWVfal9fZXp2b2tWS0VVUWM1X1lrc01DcXI2Yl9aYmFCcDZhWkM2TG53SW53S3ozTVY1cEFvdVhZSTl2bDkxZw?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
+     "source": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm9faUxXSk9ENFNDSkhOb1lQemoxMzBGYnZKRjZBZWFkRGdFNDBUY0lyQkFxclU1N3FLNXQ2dm1WRjQyTUQwVF9aT1NPbTFLRTZ3VUgyYkZhM2ZibjJ1WnlJSWJKdFoxazA5Tk9USkdWNXotRWN2S3JpeEdXdThJQnk3S3NfckZ1cTd6R1cwOEYxYXJVLW1zV19xak56MlhvcVlfNHFSX3ItVTdkd2xsQmJVWjloc215M0lNQU90VjA5UlA4dGFtNDZmOE9DN2Mwa29jZGk3YlZBdGhVUnfSAeMBQVVfeXFMUEQ3dE92MkNlTC1NV1hpRGtrMWdjR0lyV2VkYi0zQndUb1JqZTE2LWFCWGdWSGd1Y3RzamltODRNSGVXaXcyMHNFSmtzR3VNNWVnS0RVZjEwUEk5VEdRM0RmWkZtMHR6X1JBTWQ4bDMxMVhIZDF6Sm5mOS0tU29rcTNKbm83NFUtellpSTRUT295S1I1X243V1JLdTNCSU0wYUVsRkpPMUVxNGxaWkhBRWUxSnhhUWVZNGVLaTRFZ2k1TlFYU0p5ZXl0QlNFLWlQQmxnZ2dCQlhxd1NwMTZnM0tNd0k?oc=5",
+     "technique": "Valid Accounts",
+     "attack": "T1078"
     }
    ]
   },
@@ -40,6 +40,14 @@
    "lat": 19.076,
    "lon": 72.8777,
    "incidents": [
+    {
+     "title": "Seven cyber fraud cases worth ₹83.94 lakh reported in Pune in a day | Hindustan Times",
+     "date": "2026-12-01",
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUnJwcWd0SE9MbnlIbTh1cFFnVkkwNE10dzZpZWJ6NGt3ZFJROXRXa3RvbkRzSkJuRGNPeTJJeFB3MUxRSkxpR0JZZ2s1OGhQMEhtWlJSYVNRT1RQckJpVG4wN2gtUVQ5N1RQUWYwb181akNPVFlWMlJrYW50dTFKU3pCb1ZxWVVuUVBwV1JFdXoyOTZ4cU1LdVoxbGhMUy0tV3JTakdOajUxSWpuQzFhdElvdzY0MDNMSkp0c1F6Zk5TVk9RRGI2b1l6a2hXbWp0QlAydnZB0gHWAUFVX3lxTE5ScnBxZ3RIT0xueUhtOHVwUWdWSTA0TXR3NmllYno0a3dkUlE5dFdrdG9uRHNKQm5EY095Mkl4UHcxTFFKTGlHQllnazU4aFAwSG1aUlJhU1FPVFByQmlUbjA3aC1RVDk3VFBRZjBvXzVqQ09UWVYyUmthbnR1MUpTekJvVnFZVW5RUHBXUkV1ejI5NnhxTUt1WjFsaExTLS1XclNqR05qNTFJam5DMWF0SW93NjQwM0xKSnRzUXpmTlNWT1FEYjZvWXpraFdtanRCUDJ2dkE?oc=5",
+     "technique": "Phishing",
+     "attack": "T1566"
+    },
     {
      "title": "Nagpur Cops Pose as Zomato Delivery Boys to Bust ₹2.87-Cr Cyber Fraud",
      "date": "2026-11-30",
@@ -55,14 +63,6 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0MxSnl4VDFRd09oWUl1NDI5b1dpaXVEYjN1MGdCSE83MHozV3EyQk9wOWx5ekdlVk1BZmtZSGUwME96VkNfQmhxbHY0SHhuRzRueHZITWR4OUNEUG9oR2Y5VlFkb25yaU5NTDJ4N3o5VlM3OFpHY3pwSFI2LWF4aHpzcnd1cUFqOU9aUXRaNHR4a280Z1NFakxTaTNrM3A0MjVjbXZfV0RRNmdnZmkzZDV0VW1fcjdlVkxRbjl3cGZlX21vV3EyYlNn?oc=5",
      "technique": "Phishing",
      "attack": "T1566"
-    },
-    {
-     "title": "Mumbais ₹2.2 Crore Boss Scam: Maharashtra Cyber Recovers ₹1.81 Crore Within A Month",
-     "date": "2026-11-27",
-     "source": "Free Press Journal",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1pka25fMDU2UHFzeVFvRll6TnB2OWgySExTOWs4Um9iMlFmS19VcHpuX1Q0SDV2dkRTWF8wWWp5VFpBa29vMG45TXVkRlkzVzRONVhmMEJ2MkdCUGdtUHd4SXFuaVh5UmZYSTNFU0VyckE5UWpMdWxmSHJTVGVNZTVCLWpEaVg2d09zczI5bjNHMnkyNWkzUDUyVll6b18xcWdRRkdzZ0dvWlQ3T0hTYVhpWkdKSTZj0gG-AUFVX3lxTE12TzFYc2tFREZWaHphV2NLYnZqc3p4bGFFMjlRcTVvM0dBYzNmZGdmaTJDTEo1VzVkTGRVZFAwWWpIZF91R28tQzlzZnJvWjM0NzlNSk9TZ3EwUEFLU2JQOHVmRFRJbmFEMkpPMHdEY29QUXFOV1ltYWg3S2xsc1RvclFMUHBmQUpDb2l6NnlPU09KYlhpX0prMUliaTFmbG5hSjI1MlBzd05ldWdPdFI4ZmVubjVKRnZlRkxtWXc?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
     }
    ]
   },
@@ -73,26 +73,26 @@
    "lon": -98,
    "incidents": [
     {
-     "title": "US student data exposed in cyberattack? SAT maker College Board hit after Air Force breach",
-     "date": "2026-11-29",
-     "source": "The Financial Express",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOEJFMy1ONVl5VHNWQVlxbkllQldvb2ZMMV9nS25fb0M4M0lqSEdiSDJYc3B6cS1mTnRyVTc5TnhTNzVrY0tuREs4TVdHOUtZbjRmMnFPRVZBTDl4M3lvZnBVYnhEbGl0TGxlVkxZazNBTDlYYmpvSEtvREJ5LTRGR3pVbTkwMjZxSUI2T1JnMXhrc3RNOE9lQlhUbUFNMGpYOHJIdE90NlF4cFZ6cXJHbHFoYlp4MlhKeGJkRTM5ci0yVVRPWlpyVkNKMXZFRzJ2UjQwU1piWkswZjVJcmFqYU5nZk3SAesBQVVfeXFMT3pyM3o2VHZOVlRhY0tqOVBQZ1g5b2x2MDh0YlAzWEpjdjQwVENWWUpnVVRoLW1jZ3pWdTIta2ZYd01UTTBXM1RBMGZKbTdBM3lBb0JZdXdYZ3JLcEk4VGRZeGlDUUctLUFzLVlZZ3NoQlo5ZzRib2hzazNGa01hcG5vUmpPc2pDUHlKRDE0dmplbUlJaVNIcGJlcUZlR3BmTzFmQnNfd0ZLcVktMDBwbXFaU2NHYXR6VEU0NkFjOVZQN0JwMW5RWlFvTHZHVzNmMjZFSHlpbGp6RlFIOEFET0ZGOEZkTTU0MHN5UQ?oc=5",
+     "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+     "date": "2026-12-01",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
      "technique": "Exploit Public-Facing Application",
      "attack": "T1190"
     },
     {
-     "title": "Hackers breach US Air Force cloud system; critical parts safe",
-     "date": "2026-11-28",
-     "source": "Inquirer.net",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2JXNUFkUmR3VTBsT1ZHOWZsbnNOQW15Rjh4aUM5TWoxSGQyMmRCMjJRcTJyVHU2cDlKc3VaOWs0RzZYR2k3TU10REgxYlh0cHlSNVU4VHFZU0RzTC1IdjZIOWpkQWdOcUotNUZTNDR6TWJKZ3FIQTJiRVhkSnpRQVNqTWpVdm9kell1cW5yMXNaU18zMDhXV05fV29rYjd3UWF30gGoAUFVX3lxTE8ycWxJY05DRWlvVDl3QUx6NkpxTGtDcFBtdW9nVU1mWjZ3Qm1SVTZzNmNzY1lSWTBYa1dBcXpCT0x0alR1RkRGbFg0WDFwdGxHYUViUmhlem41eVBmc0I3ZjNEeDNPZE13S1VXdXFxYWlFRE84SG9CekhVaFJiaTFaQlhSV3NISFA1eTRranhUbC1wSkRUR3g2MEQ5WU1sUUpGUGtnSC03SA?oc=5",
-     "technique": "Exploit Public-Facing Application",
-     "attack": "T1190"
+     "title": "CISA warns of hackers using AI tools to target federal agencies",
+     "date": "2026-12-01",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     },
     {
-     "title": "Hackers breach US Air Force Cloud One platform, risking sensitive military data",
-     "date": "2026-11-28",
-     "source": "Chronicle NG",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qOHByQnAyZjNtckp6Y2xmQ25zUDJ2SFlHU3ppNmozcjRjTEFfczhwUDU3ajdHTXp2bXBkbjFsd0o3Y3lkRHZfMHdCUlppYXBqS0xJUnJJVWRUVVlFdi1nUkplel95ZjhtOTM2RWpUOWV5Rktp?oc=5",
+     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+     "date": "2026-12-01",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
      "technique": "Exploit Public-Facing Application",
      "attack": "T1190"
     }
@@ -105,28 +105,28 @@
    "lon": -2,
    "incidents": [
     {
-     "title": "UK DWP cyber attack takes pension and benefit sites offline",
-     "date": "2026-11-30",
-     "source": "2-Spyware",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkVzVFo4UGZkMThjS1hZdlNFLTlNSmpTLXpGYUtqWHhSUzNvUEJaeHpuZDA5LXhkWXVvRFBOUmNxX29KeDVHSFZpSVJGdXJzckZNLW1VWFRIa3hfaWVBRUNLSVZJRkd3QXlzMHZwVFdOTGVvZEtEUWFKQm95V3M4NA?oc=5",
+     "title": "Andy Burnham confirms AI-enabled DWP cyberattack as UK orders urgent review of government digital defences",
+     "date": "2026-12-01",
+     "source": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzTFI1bXc4dHY2TWNqQkpDYVhrQW9BNUVjTmJram12Z05EaTA2YVRXV21fU2htVGpibzlz?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "Cybersecurity News: Air Force Cloud breach, UK Pensions breach, College Board breach",
-     "date": "2026-11-30",
-     "source": "CISO Series",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHdwalZ1SEtoYW5WbDZEVnpXYk5VNUVtZUtPLXRwU2VMajZEVjZIaUZHZnRoLWYxeGhvQnZGaExkSXo1ZTBxWUVZcUs3TGtmVF9fcVlPd09VWFAxTy1hNmxtMldfTlRJSmhvX1lrZzdmTmdOQS1sSmRYTVZ1dndSbjNSR2pCQkQxc1gtbHEwM21YNE1GMWtmdWZ5YjFnYk1fNkFTS3hhV0k?oc=5",
-     "technique": "Exploit Public-Facing Application",
-     "attack": "T1190"
+     "title": "AI-enabled cyber attack takes UK Department for Work and Pensions services offline",
+     "date": "2026-12-01",
+     "source": "Global Government Forum",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0xmRmIxX1R2R3dTU1U4SFFpaVBMMUVSSm9TUF9IazRmTjFWNnE2djg3OEFCdy10SEVvVXlnNG5veWRaWGFRUUVXTVdUSzhiU2FuUHFVM3c1SVpVbWxMN2RteFBINEJ2VlhjckRfbzJpNjczekx4aDEzRG5FNm5wUEM4eEVIVDJUY3NabTBrTEV4OHVHMUktS1lhdlA3NFRJdXR3Tm4ySUl1bWMxY0ticzFTeUxxLXVRUk43LV9R?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     },
     {
-     "title": "RuneScape dev discloses breach, warns players to change passwords",
-     "date": "2026-11-30",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-     "technique": "Valid Accounts",
-     "attack": "T1078"
+     "title": "UK PM confirms AI-enabled cyberattack on UK pensions, benefits services",
+     "date": "2026-12-01",
+     "source": "Peoples Gazette Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkR1UnI0TkVWVi1qLTJJQmRmUHkxNTRkM1BTWnlSZXN4LVJ3WVNKSFRSdTIxSjZia2ZJaXhPYnpGb0RUc3NLSUVVa2xLSFJPM1kySl9hNU9Lb1NhREx3M2MxM3N5UjBQWXNTNWFRQWY4SjkzTW11VGlBMDN2WGM5N3JaWmhGcVIxcTNZZThWWGQwZ0toUWppamNB?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     }
    ]
   },
@@ -137,26 +137,26 @@
    "lon": 90,
    "incidents": [
     {
-     "title": "Russian hackers claim to have exposed a vulnerability in Europe’s top diplomat",
+     "title": "Moscow court orders psychiatric treatment for programmer in Russian Post cyberattack",
      "date": "2026-11-30",
-     "source": "TodayPress.tv",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWdMOGxhX19LYVQ3RHQ5X0I4VmRRNmI0VGVNbUVoNDN1cW1EM0VjTExxVXc4SWxrOU9ubjFZRUVTSlNENnBXVnVnMHNCR2lhWmlmQXNMU09DQ2NZLV84Q3RJeTh5eVE1X0lVZnB4WkJSN0FONFh6Um5yZUlfYUp5RC1Qenh2WjBlcVYzb0JIVGxGYTYtZXZyZmxaVVkxLWIwRElVRTRhLTM1aWpU?oc=5",
-     "technique": "Exploit Public-Facing Application",
-     "attack": "T1190"
+     "source": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZmxOM2djSk1HX01OOWMtUTNlbTVvODJHajR1cGh2eWszaGZJY3l3OTBUUjVqMEZ1MzFrODJ1TnlrMkpFNUtrSDRmZldPTk5fZ1R5cF82RTJTTzFzUzNDLVFBZ09tRUt5anVPZHVfVmw0ZWFPR3VlaEZiUllUYWVXdEJTMGhBbHlBcXppcnlmUFpoSjlfb0taVWNMc1ZMbzVqVzFqaG1KQ1h5RGJEUkVCeGEyalY?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "Mahama’s 7-Day Cyber Attack Probe, Russia Student Concerns & Suame Tensions| What’s Happening?",
+     "date": "2026-11-30",
+     "source": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DbG9MNnVyV1NlWjVVUmZSUUZQSlBvMDFNZlVGbUJEZ1lCYVFOdnpEYWd3bEdMQ1NuZFpDaGI5Q3FPa3NrckdsRjZUbEJmMHR1WmFIQUZlTnRWWDFQVGhEV3ZfbmLSAVxBVV95cUxNWW82cF81Rm05NVhYZF9lektuVmNVcEVHaktTdnVsdHpGSFNTYUxUNUJuaW9WcGp2eFYtRkY3WlB6RVhfeEtpU2YtNkhYd29GTnlldzM3bkF4dGhHMA?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     },
     {
      "title": "DWP benefits payments ‘will resume on Monday’ as Russia accused over cyber attack",
      "date": "2026-11-29",
      "source": "The i Paper",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjlROFBNSlpWbHVwenkySjB1MnJwdWZHZUhzOEtrUUJCNHhXYUo2XzJmbl81a0hwdWs0ZkFKZWRlMVJrRTdFblVDY3JLcjQyZVoxRzdPbkxKYXpDMkZvMTNFSmJuSmtYR0ZLSl9STDVnMzgzY004YWFXaTNxOTRhU3BIZTlhZHM5cWRhVlRlU0I2UjNuamFZTg?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
-    },
-    {
-     "title": "Cabinet Minister Refuses To Say If Russia Was Involved In Cyber Attack On Government Department",
-     "date": "2026-11-29",
-     "source": "NewsCord",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40VEZ6dkwwYkwtUjlWRmpHNXZVcUx5THNRNTJaZW9iLVdlRm5oNXhSSzJaM0VlQkh6SE5Rd2s5UHRBODBxVzBHazNwRG11c2Uyc29jN0YwenhBdTdNUENpWFU3VjBqVnJtbnpSQXA1Sml3LXNJV2JMSUFoMnh6Vzg?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     }
@@ -169,28 +169,28 @@
    "lon": 104,
    "incidents": [
     {
-     "title": "\"Put an Invisibility Cloak Over a Phone Number\"... 'This Country' Takes Action to Stop Voice Phishing [China.zip]",
-     "date": "2026-11-27",
-     "source": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45M3lQeWM5VG9XNk1uMnlydVFSeUhSUVhhOVpMSHZvN1p0UzRtdWdWQ3FHV0pWUGdyV3FnSzltOGY4WHdrbE9McmVZbktoS1doSDhhYXRTTHlCZ3NWZ2hhQnlWWTc?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
+     "title": "Two Greek Ministries Were Targeted in a Cyberattack. China is Now in the Picture",
+     "date": "2026-12-01",
+     "source": "Analytics Insight",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0xEN2ljZmFLdWhCSkdwcUNMaS13MzlScW92Vl9ieHdhcElrZmZIbW9JVFVFYmtyaGtPT2UyRjRJa3NMOWtuZk5KZEFUYmJWMnJ6cVE0bHNYWWg5c2lFSTBBelNBazNFUlNmSkpGNzFOTjFTelViVmJRWHR5RVNrQUstem1jQ0lfSFZ3ektiS2ZEX3hDYUtpWkJqQjNtaTNNX0sxWWJvVXY4WTBSdHEtSXh0T2VQdjFS0gHGAUFVX3lxTE85MEplTUNYMUxRUlJGMW9WRG5mWEZUNVEyR1gwdC1DWWt3N1FYaHVYamY2T2JIblBOaHV5VEVTd3Q0RmVnbnVQSmJwb3VJYjRRNW1LRWkyTjVRU0taLTNBcWFyYUN1amZHNWl1NDhBeVAwZWFoRnhQOUVDcHMyUlREa20zZjlIWjMzX09XZTU1U3BHNi1TdHJTVkx3MVQ5Ym5KYjFROU9pc214amVTa1lPTktLTnZYbzNQN0k0VG54alhUVmZDZw?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     },
     {
-     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-     "date": "2026-11-27",
+     "title": "Greek agency says Chinese group may be behind cyberattack on gov’t ministries",
+     "date": "2026-12-01",
+     "source": "eKathimerini.com",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWxSVnNvZ1hkSnFVV3dlaUtYZVpmdFFoMEhpRHNVMlk0NmljZFFWeXFPcFJhRlI1Y1libkRCZlVoOWJramx2bVdVMUpEMlVzbDFyczMyOENkMmJ6Y3J1cTg3YW5RRDRpX1B2ZmVGVGMtaE1YeDBkWWFIV1AtRGZmN2t0ZXl6WnhnUjFiZ1Exd2Z2bjRzVXpLVlhqZFNSN3o0MnEyT1hBaUREOENLVmVfOGVpUHhKNnBJZUVlaE5aMWFRUW56UHpzOURmanZ5dEM4RkZHaQ?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+     "date": "2026-11-30",
      "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
-    },
-    {
-     "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
-     "date": "2026-11-27",
-     "source": "Help Net Security",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmFIZkQ5YXhaTnd3RURxdDlkUG1OM3JaOE1uNlJ0TUxiX1lUaEFzMkNCNHdZQkZtbm41WU84SlN6azNEVEowRWsxdmlwZFVjQ1NvSF9zX1NNdFJoLWFLc184anhWc0dQLXhaaGtScHBCZEZkVzhER1FpaFItQVllZ05YTWQ2RzhZcWV4YW5aUlRVM240SXFZZmotdE5NWjJFR3Z1bg?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
+     "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+     "technique": "Network Denial of Service",
+     "attack": "T1498"
     }
    ]
   },
@@ -201,20 +201,28 @@
    "lon": -52,
    "incidents": [
     {
+     "title": "Brazil's Santos port restores key systems after cyberattack, vessel data still offline",
+     "date": "2026-11-30",
+     "source": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0VSdnM2cThnZjZfSXRaWUY4Mm9DZ0RTeW52Qk5LTVM2WmN0X0dfUk1uYmlsemVSQ0hHcmRZZzZoaGk2RFV5VTlkWjFaQV92U2R6bENpM1VrQ3lOT201blVSMkJhTlJSSnVSWWp4LUhnR0RXX2x1YlRQMTVBR3ducDlCOTdMRVdYWFlCSUFfZGt6UFdXZXdzQ2VvXy1wY29BSWZKMnQya20xcGNEN0RZdjAzMGVnV2N6OWZB?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "GLACY-e: Brazil strengthens judicial capacity on cybercrime and electronic evidence",
+     "date": "2026-11-23",
+     "source": "www.coe.int",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGluUkl2am5IbXpkeUxkYlJib1M3a2F6cGZFN3hrYmFZalZMQ3JpNXhkVWlJLXlKMUFUc2ZCenl5T2xBMHFyalA4eDBfaTczeWxXOWJlQm5CMkFGbXBOZFFRS0tXNGt0dkl5Q1FBQ1VGc19QdDFHX0RaaHkxSGdjVjJETU5EZ1dzX29yblNCVzZGVnBnUE1xTWtDcFVsOS00bmdlMElERkpfWHRYbmxENHU0UXktaklrSm5XUEtSMA?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
      "title": "Brazil’s Largest Crypto Exchange Mercado Bitcoin Hit by Possible $40M Hack",
      "date": "2026-11-18",
      "source": "BeInCrypto",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFRCLWtrVHdmVHhwX21NcTRSLW1zTnMxbFNEeTRfNkMxNWhMVVVUYTNwMnF4eVNXZGlFZ2E5ZW5IODJYOGQyOW5Zb3M1dlM4Tmc0amxWeVNRNEZ0YktfV3c4ckJiR2ZPazFWZWVEYzQ2elJTODNGLUxMS1NLd1lYNVhlNHU?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
-    },
-    {
-     "title": "From Assault Rifles To Phishing: Brazilian Criminal Groups Go Digital – Analysis",
-     "date": "2026-11-15",
-     "source": "Eurasia Review",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTlhSFJzb1lMcGFqSjVEQ2NNUTc4azZJRXotaWhacXNjMHhxOUpXeHJ4WHhzV1ZGLWVzM2lhMGsxd2pEV0hiSzBBZDFsWjM5dGZJdEViN29DS3BocDlEdm03VV82LXRUMUNpUm05dVdSWHJJYjN6VjgtWjctTzJ3T2pYVXFxOFJDeEZlX0pZaW13UGdHVmJLR2t1MlBUZUVCUlk0TE9peXBLa0JYbjF1VTFsQUJRZWw1?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
     }
    ]
   },
@@ -225,28 +233,28 @@
    "lon": 10,
    "incidents": [
     {
-     "title": "SAP Cyberattack: Hackers Breach German Tech Giant, Source Code at Risk, Customer Data Safe",
-     "date": "2026-11-27",
-     "source": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUkxN1hYVDhhNU5yTUQwaG5aU0JwMnk2dDI0U2hBSmU1NFdDcXBIQVdUeWpYa01hRTl6dHgzaU5US0Z1bHpIc1NqX0dkMm4xbnM5LVk0SjVyVkgxcjRTd2Q4NGI5ck1LQV80cEFQLUhjSnVjWWcxcnkyM2g2a2Z2VlZBUjNjZEloN3FqYWlB?oc=5",
-     "technique": "Exploit Public-Facing Application",
-     "attack": "T1190"
-    },
-    {
-     "title": "Germany’s SAP investigates cyberattack, finds no evidence customer data was accessed",
-     "date": "2026-11-27",
-     "source": "cedarnews.net",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDlaS3dnQ1ZFZklXQldra2c5eEViNGktNTVtY2RnSkh4MGxqUWhmeVFnZWRYNWVnanBWekp1WUVRZDdDRFYxZWxDcjBxMUEyUFlsS2IzQno5ZXduaHVPTlMyVkZ1emRiQmZPamxnQmpQNFZOanhWX05zLXRwSXJIZWRUS2Fjc1ZfTjlrdDBrc3ZKeDhvNDQ0YXU2TUVPVnhJZTdWOTJ4VG1GNS1iV3hILThKSW1WMHdCSHpR?oc=5",
+     "title": "Hackers Deface Jewish Websites Across Germany With Antisemitic…",
+     "date": "2026-12-01",
+     "source": "JFeed",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ySkNoV1Qyc0xtNmViN19Bcm1HYWJhRmJwanNvVEtaOHJ0bUtyTEsweTRlOGNQa2Nhd2NmQ25ZZ1hxNExfeFljSjk1LXNrWVB4YWoxU2JMcWwzZzM5SlZoMEV1ZkZpb3laUE9YUlNkN3VQcWxDN0hnQnV3?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "SAP Cyber Attack: German Software Giant Reports Security Incident, Says Customer Data Safe",
-     "date": "2026-11-27",
-     "source": "Outlook India",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXltVEU4WWhIdXd6blNxUkFsUUw4TUVsZVJOd0g1ZEIxejE1c3EwbExqcVhadUFHSzVHR09WZGhGMmJteE5uSW9VQUhaZnlYdjJDOVNTX2V1OVoyUGgyam5EQkxERGhhemVQaFBmWWxUVktuNGY2bDBjZU1tUXgtekVaTXpjYmFpaWZTc1U5T1VNX1R6TDlIdUJMTkd4TlBzd2FIZkhCbHFod9IBtwFBVV95cUxOa3F6ZXlvZTF3UTVONEw1RTdOeFJqUkQ2V0ZsRS1lcENrRjMtSkJMV3V1dDl1QnpzS0RUZDBUMmdURkVHNmVZbVVOTEFoRDNOS3B1MDVRdDlfZ3NzcFdYcHlnS1NOLUo2aUR3VGxOeGswX2FUZ3V6d1FFRmRCN25BWDNoQ2E4em9tQkhROTVYaXByNU9SenhtWmxDVExWSy13TlhWbUdOTlNTSUZTMWt6MGhPa1psMm8?oc=5",
+     "title": "Jewish organizations across Germany hit by coordinated antisemitic cyberattack",
+     "date": "2026-12-01",
+     "source": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUlkzNEpiRmt5WXBvcHJXQmpVb1FnbElsWnZhcjI2dDQzbGRIMDVrbTZXX0Z4R2dJVmdhUEFVMmxjRm5PR19UMzRBT1p3OXRUNU1ERGZ2dHMwUHBOZi0tVWJOYlpzby1TWVdQYlF2UkFTQjdIb3lGWE9qUlJMMUxpRFFpc3R3YXJ3NlhSVmJVUWo1Y1pWRHdVWmdfVXZFc0tKSktWLWtSQkg4ek9JVUHSAbMBQVVfeXFMUFNaRnoyQVpDOHFJOFZjTGxjVy1jUGlUZVpPZWZmNjgzeGRBVXRGdDJ6UGdFMFd0YTY0S21JNkZKRDg2RnRXVnpUWkZhQ1N2a3ZZR0dyLWpra01NOUpxUGk2UTNCLW1BRklMS1Q4LXBlaEVuNUwwaXo4bThjbmRnMEJ5Q1Z1bHJXaGdfVnRqeE83c0ZZeF9aS1hNWlNfWDBVRVMxNnZXVmtUQjBpYkpzUy1QSmM?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
+    },
+    {
+     "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+     "date": "2026-11-30",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
     }
    ]
   },
@@ -257,24 +265,24 @@
    "lon": 134,
    "incidents": [
     {
-     "title": "Veeam vs Rubrik vs Commvault for Australian Ransomware Recovery",
-     "date": "2026-11-28",
-     "source": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2VHUWxhNXRlY3VaNkM1WkNiNkxmTk9FUlR3b3h6OWJwdjdqSWtoT2xXZDJJaUZmdnAtR1pXM3pvUzRJZ1pCUm1VQ29lZ0dOcnBHZ1hDUnlpbUxMRi1TenMzV29lelFkZWo0N05XeXhhal9YQ1llUVBPVzZ1eWR5RnJnZ1pMZDRoYWp2dS1WdlRvbktrLVREVExjVGV6YWI0WlNwajh3?oc=5",
-     "technique": "Data Encrypted for Impact (ransomware)",
-     "attack": "T1486"
+     "title": "Bazaarvoice hack: Review platform used by hundreds of Australian retailers discloses global data breach",
+     "date": "2026-11-30",
+     "source": "Cyber Daily",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaXdQRXFGYUNOWlNtNkFpcjlKSU9uZllid25xODk3UHZ5enNCb3pRX2lDUWdOOGo1Zm1rUXJuV2F6LVV1WlpaazN5d1ZfTndGZnZxWjEzZVpKNmFDMWFOTWp4RFVLQ3RmVGdlMUp5bGdtOWxDTWZjTk1faThVQ0NHYjJ5Uk9TREVHRXA4cno0dlFZX2tjTGVlcFRsdnMxTnFTSm5XRm50bU1DNDZRR0Q5SG15SkJ6TnhaQ3dPUldPRW8yTDBDVkhxcG5yLVNhcks2V3JfTE44ZVJCZlU?oc=5",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
     },
     {
-     "title": "‘Dangerous complacency’: Australia is unprepared for a major hack",
-     "date": "2026-11-27",
-     "source": "The Courier Mail",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQzhJTURpdHFSWUtRMzZndmo2TnNqMUtJT01jTkUzX3lkWnJ5NVdDMUNnVGVwREtxeVcxemNYbHd1cV9HTWxrLXNPNXZpRlFNbGZHSHNCck1GcV8wUDIyaFl2U1A5dnRhc1d0dGhxejU2YnBRM1pQOHFSWkVtZmpBdXJ1cVp4cUYwX0MxN3ZFS3BNZ1VDZ0dGSWtkd1JQbkFma25WY1JoVlphM0pYTFBkOVY0azB6STIwRllyaUJlOGk1ZWREQk92QWJkZWtTVmRDT2VIendDLWRjeHd0RmR0c3hENHotRGZuaEl1MDJUYS1RSUhGNEVMNGZlVnFZX3NDNGI4VzVCWXkxWjY1M3JRdg?oc=5",
+     "title": "Australian central bank warns of AI-powered cyberattack risks",
+     "date": "2026-11-30",
+     "source": "IDNFinancials",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3ZFME9oLWF1OVFBZVYzNTRKQjlzd2lycmhUTTZkVHpoMDczSFBOWmdicmdxMXVickRIOVVubmFYaFNQX0RpeGFiU2JkT0VWM2xnQ1ctNGI4eGNvYUpaWHY3Nk5Md2U5UE5lMlNyT3c4TlozVVo2MHZGR2ZBT3E0SUpKZDZFcUFZa21RSUlMa3RpQ1VjUzF1cVlsTk5fR09yZl9pSg?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
      "title": "Australia says OpenAI agent hacked into government website; investigations ongoing",
-     "date": "2026-11-27",
+     "date": "2026-11-30",
      "source": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ySC1UQkNCRnRHSE5XLWpwb3BINkZOWTRRc1I4UnRCaFVkSFAxbElRZ2xKdng0MDVQQWo1OGZacGtJXzI4bUNMbkp2NTQxMkIzLUpYNGRyOUFpdFZaRGc?oc=5",
      "technique": "Initial Access (vector not disclosed)",
