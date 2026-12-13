@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "note": "Auto-collected from public news RSS (last 14 days). Summaries and ATT&CK IDs by Gemini — best-fit mappings of the public reports, not attributions.",
  "places": [
   {
@@ -9,28 +9,28 @@
    "lon": 79,
    "incidents": [
     {
-     "title": "CBI conducts pan-India searches over AI-enabled cyber attack on fintech firm",
-     "date": "2026-12-12",
-     "source": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXNuQzZVUlRZVHcteU8yemQ5elFuWjluT0QzeTdYV0RaV01OZVZjV3kybUJNd1dXRjUzQy1EWGxXM1BfVm5MWVVWeXh2VmY0TFBGMmNqeVNaRVdfZFRVMmg1cVlVR3R1OUF0RHV4QUZqTWdZZW1GYmVEajVPTHZwcUk2dlJEakdSeXBzRjlTSl9ZbzFyQWlERzM4ekpkUDBHYmpBOFZWTUt6ck5uX0hpczNYYnlING9DTFhBREpSWDQwT3lDanQtN9IByAFBVV95cUxQMXNuQzZVUlRZVHcteU8yemQ5elFuWjluT0QzeTdYV0RaV01OZVZjV3kybUJNd1dXRjUzQy1EWGxXM1BfVm5MWVVWeXh2VmY0TFBGMmNqeVNaRVdfZFRVMmg1cVlVR3R1OUF0RHV4QUZqTWdZZW1GYmVEajVPTHZwcUk2dlJEakdSeXBzRjlTSl9ZbzFyQWlERzM4ekpkUDBHYmpBOFZWTUt6ck5uX0hpczNYYnlING9DTFhBREpSWDQwT3lDanQtNw?oc=5",
+     "title": "Anant Singh claims daughter Shivangi's Instagram account hacked amid rumours about her marriage | India News",
+     "date": "2026-12-13",
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUUdFZ2xLODhWTXFLUFlnaDg1SkpQSzBrNHZnRWN3YmsxT0NsX1kyZng1SEt1NEpUb0FNU2RhY2VUYWdyd0Z1Nk1tMGZ3U21mSDRIRGVGUDFHcUlXM1VDNXJ6dS1qLXhtVkpLMi1FcUd1clBZQ0NoUEhmd3k2U2gwMHB1eEpLWGEtUUE0N2piRFRnUjFBVWtGVmk3S2RlR3ZQT2xiNlNpUm9WT3U3ZmlDaGJUQ0xsZ0FxcDN6SFlWTzhJRDhHaWVyYmgxaGRzOUwtMGtjT2VaM1FCS19ka1dEelZwYWtFN09fSF84UlNn0gHzAUFVX3lxTFBsU2NCaW5ldjNiaWIwR2FYN052NS1qbW1IU2RwLUxmSEp2MV9RaGMyVmdjcTB3UHJyRnVxcURfdlJCcndhU2VScmNuX2tXZjNYOXAyRGZ3ejhQOXN3cXdiUmpBdW45eEhaZ1N2NWJhRzBqa2gwNXBRUGwyY1lNWE9NemFCRk05VWx0WjRZX0otemJYSDdMWndvanZTTGVWVzRIM29kaGxpQXNOOS10cEZiTUw0dTFObUExMUZoZXdRaGNRMnhFcnpYUjdueU1IQkNZclhxNGFCLXNWZkRrV1U4Q2lfbU1XRkI0OXNYZUxQS2ZVbw?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "CBI launches pan-India crackdown on AI-enabled fintech cyber fraud, arrests three in nine-state raids",
-     "date": "2026-12-12",
-     "source": "Telegraph India",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2VKYTZOcmF5VFdmODFBY2VNRVlQOEV5c1ZOVDNxREFiM2J0Si1sNmRZdTVZMDBmZ0pzS1BxbVhNYVNSSUNfZngwRG9CdUN4amtIckN4eVZxOFkxMm1jVFFRQU1LQ2FwMlRTWmhDMGc5bUs3WmRmWnl2LTFKbDVfUUFIWVpMVDVrTV9CZWczTS1CLVJSUXRoVF9SdGVrNTd6Tm45YmFHQ2JtT1U2a1NtTDhTQUVkbmFWeDYwN2JadXpqbXVzN0EyUlVtdXUybG8ydWZxeFJ0SE5kbkhIMHc0c2s1c9IB6AFBVV95cUxOa1dRNXBuQ2NSX3lSMlNILUJYa3BpYVBocW1UaXI1bFltNEdhSXZsVHcybTk0S0k5cmwzMDNQSE9BcDFvY0dQZEdfaDBZNHJWWG9xczR4azl6cUdRUlBNSlFvb3JPOXk4djJCTnNUYmE5TmhxNzdYUTZDTWhQRlFYVWZsa09SWnpqMzRtMjh6aE5iMkpseS1YUk5CTVdpODNvOS0taWtHQW1aNFRyNm1OeVJzUzRXcjFFU0xYR0pESlEzbEtJTy1ESTJIYjh5TFpua0k1a01pMHVGbnd3Ulhmd3hWLUctUXRx?oc=5",
+     "title": "Bank insiders involved in cyber fraud? Delhi Police arrest 41, freeze 270 million",
+     "date": "2026-12-13",
+     "source": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1JieEtYNGNmblp3M0RxZDIzZFVFblhvMC1pQUY2WHNLdTVnZjNqc1JueUNvWjFkR0NFekhOcUs1Z0dRY1JvTWNCVjJXWkk3U3k3SFk3S2pVZGJRRlN4R3VGOWR6MEJZODY3MG9Nd0w4c01ENFNGUlZMalp5SXJFUEhkQ3g5dWZQTDFLRTVmN19xQS16UzB6bWV4S2RJNXhWS3VjYkdpbk9GRTFLd1RHSlRPZkRjbl9mdG1kTVdyN1RzbURGdzdfQtIB3gFBVV95cUxOd2NDYVlGRURIdi1YUHhPQU1PRkFGaEJHd3k5S1I5bGdvQmpGdnd5VVdLTzZWdWFENHBfdWxJN0t0ZTZub3RJWWdtUk4yTWJJQU4wYTRaLXlSLVMwblJudFc1aEtGSFZrdzkzaFNkMnR0cDUtWENFZlRpaFZ2LUQtNzdFejhRNzcyamFKQzRXX01MMzV5SmFxc2hHVG9VWndLem90ajlzSTNLMWNfX0xUSHZMRDZfc3VGSHN0ZFBFME9QRVVNV0trMEg1c3pia0JqMjdyLUR1Tlo5d0c2aXc?oc=5",
      "technique": "Phishing",
      "attack": "T1566"
     },
     {
-     "title": "Cybersecurity In 2026: Data Breaches, Ransomware Put India Inc’s Cyber Defences To Test",
-     "date": "2026-12-12",
-     "source": "BW Businessworld",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3BOZzBSSTcxYUZLQ1ltV1pyUFpvcEx6SWVNakJGZlpjMG1aV3B0Ujk4Rjg5YnFnT1hseFdUcTF3MTE2d2pqRGZZVHBNWllidUFIYmktS0h1S096bVJtU1Q5R0VVWUYxNC02LWpKQlp2ZUJ6aXVBRXNXNjFVRmRfSkFXc1BEOE1mcGZLVVNaSWRNdENSNXFiZVlyTENEcUR4NU9ubHVnZGdNeEN0TkUzblBtbzFEYk5iRTNwTDlzRmh1VkEzbTBLdw?oc=5",
-     "technique": "Data Encrypted for Impact (ransomware)",
-     "attack": "T1486"
+     "title": "Nationwide operation against cyber fraud on NBFCs: IFSO, Delhi Police arrest 41; Rs 27 crore frozen",
+     "date": "2026-12-13",
+     "source": "www.indiagazette.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmhvZ2VXM3NJYXI3RkJsVWdrd1NnODFxZ0hkeklhM2ZrSzA1TUxXME1kSVpaa01HNE5lTHRoeWI0Q3doemxYOGw3N3hHUGh6am1WQXhIbDliZ3JhR1hnN1VIQ3dFMFFfbjRSM0txaXdhel9fUDN2a0trRnMxSWRJclhnQllyRGVhT2R4TF9GNXE2WnVMQWQyaU0yZE11NXhCMzBYaHU3eV92cXloaU9Gc1hVdG5RUU55dHkzNG9fcWFibDM5TkZjeDlxYzhGMDk0elVxbzMyYw?oc=5",
+     "technique": "Phishing",
+     "attack": "T1566"
     }
    ]
   },
@@ -41,28 +41,28 @@
    "lon": 72.8777,
    "incidents": [
     {
+     "title": "Pune Digital Arrest Fraud: 75-Year-Old Yoga Teacher Cheated Of Rs 75.55 Lakh, Goa Raid",
+     "date": "2026-12-13",
+     "source": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVS02aHBOMHRQV3dFWUNid0ZOODZyUlo2RlZCS2FaOFBtNHhuU2lNZGFCd01MbGdwUERhSmZ1YWpGTFlZcDlkdlFZeng1LWpqUkJ2R2Vuc3pZZXV6Uldjbk9ib1g2MGk4MjFuQ2NUYjhEQi1kT0VwS1UxSVRSZTFBYlR5blU1Q09hRGxZeGJxOHRvU1dMRV9hMXRaMmdzZw?oc=5",
+     "technique": "Impersonation",
+     "attack": "T1656"
+    },
+    {
+     "title": "2 denied pre-arrest bail in betting app, cyber fraud case | Mumbai news",
+     "date": "2026-12-13",
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHBlc0oyd0xmQjFEcElZNXBiVW15VExPNGhvSVVFU0FyTlBLMEZFdXp6N1NUcllra2JXX2s1Z1hNWDU1VWNSMjdObVVWZDJFV3BVZHlDSEtvaEwyLWJSV3ZPY1BLZURTVXp5MlR1NEw1MHlkb3pJUG5DYzQ5bDFOTi1qMUxFVHdUWkN2NjJXbV9RWXhKV1VUd2MtT0xnRFZuakhWQTJKS2s5Wk5SVmFTNlhxVGJpZzRiMFhyOERadVViaTU5elHSAcsBQVVfeXFMTWVXRWFxUFBPYlJWVXB6OXJnU29lbVE2OEc1aTBIMHZsMVh2U1BlU1Y5bEVMWmdfenowaXJ5eVRPY190VGlHeExwc0FqdHNnUDNjLXREQTBUYWttRXIyM1paMFRjR0hWZ0dhbGxQUlJxM1NSd205cVFJUWt4ZUFBNWhkMGpOeHFCLXhKel9ldnl1T1V6Mk0tcVNITzluXzRKNzM0c0l3RElwMzJPc3RfTzFVU3ppdXlZc09Jdk1LSWJwQkxJRXdGYWtGNTA?oc=5",
+     "technique": "Phishing",
+     "attack": "T1566"
+    },
+    {
      "title": "A Kerala BCA student hacked SBI’s Navi Mumbai data centre using malicious code, stealing 3.75 lakh custom",
      "date": "2026-12-12",
      "source": "The Times of India",
      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPcWhwMnpEUXlaMjVDcXhab2hOci1PbHdsRzlQX3RCRXZwZTl6dXh0Tl9nVkVFaWw1YkxkWWVQRW8zWEljZVptU0ptYlZpQTBWaFZTdmN2cVBGSnVKZ2lBQ1czaEtRaHBaNjlzTzkyY3pDbm1xZ2V4ZHVDSmhTTDFsM1RWMXpBWE5Vc2Z1OVpwRmJtMjBlYXU2N2FxaWFrWXg4X1hIb3B1MHhFZ01FRzhWbjBoUmgtMjBUbkx2OHFQMVJ6SmFaMXJXQkw1RXBrak5qUHNNQlM2THJsRjJxMV8xbmhOSHRfMjZHVEVvSnM5Y0R1bFRpSkowQlVQaUhCeU9BVmkxM1VjVUIyalcycGlqXzc0bTNuaGFpWHVMaWs5RWJMMEFGLXJWR3Nhd21RamhOQmdsa05zUGhkem1EdWFxdVdXWWt2aE45MXdPZkFPeWlCQnZOQ19Mc1NHS2V1NVgzU0dHUHZIOEVxN0RSTkpMTWFkWTR0eXdkdWFWeXRGQ3VNeU9sY1NiSV9xZEd1cmVVdThLV0pvdm9LWlNHMjluX3lvQzU2ZHVlRVMwVW8yXy1kV1BFazNz0gG8A0FVX3lxTE9POVBtTlVlV2E2R2JTNHhuSE5UWWZMV0FLRVZFd3pDWV9MVUpNSVNORlU3YktVSUhtRG5qT1NwV1JZTlpjb2NtcWZ4WXdXamJXVW9SVS05cHVXeE9TM3pwdm9yVFQxY1pJc2VZX1Z5UGVDZFFNZnF6UTNudS0tX2Rsdkp0M3AyaFIwVmdxUFBrVXRlQmtvNEM0QmhLRHhUaTh6Nm9XQmRTN2hqQlpsa2dhUU9USHlUVFJITzRjMXJ1dGJXeURRSEYwRWRRMU5FblV1UW9LQnB3alUwRDNXdWFYcTFWbmUyQjIxT3M0NXZVaHZTcUc5S1V6T2QxdW1FVFhhQnNQX0p1V0E1STJqOUxKN3AxNjZmOFlYTUQ4ei1XTDh6Z3NVWHpIVVp0aHVBQTVaZkw0dWxmNUYtZGgwWlg3dXNSRkVhcldGNFQybUdHQk4ydkxfT2FQQTNQd1duNVpybUEwejRvQ1VfTkFOb1pmVEpOcUdrdEhhXzFoTW51SjMycXNxRUFXOHVSZWdlSVR0TU9DSG9XZGRnM3kxM0U4aDFRNmhJaVpyOXp6SnRUWDhia3BTRGVZTWpQcA?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
-    },
-    {
-     "title": "Arrest of BCA student: How a Telegram trail led Maharashtra police to Kerala in SBI data breach case",
-     "date": "2026-12-12",
-     "source": "Mathrubhumi English",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdkdtZ0dLbGlUUGl1SE1fbTMtRGRFVXd2LU1kbTlycW9YUFB2N25PcEpxNUpEeWo4c0FqNFFkUFU1NnZpN0VXNklQRGtELVRJdGw1a0NfVG93eFhKZUJISVVPNzN5R1RpTmlQT1h5YnFtcTBSOTJYWHhzZ1NYUjFlXzdGdlBQUkU1MGwzLWZYQ0h2RUxpNkt5ekZiYXZsNnJsV3V6czltSlMteFNW0gGyAUFVX3lxTE5wVVNidEJ4OHgxNXJiNVRlNlZVN2ZoS3liWEdVRTQ4REFyUjg4dWRKWUZndUE2RTltYXhjWnlzYjdYSTdVNkhhOVl5dGZvUlF6U1R2QkhOUWZ3M1ZMQllCeUczRkdpRVZuUjZrWW9ZQzEyZkI2eUJGZmpSbkRvN0FCc3VudUg3N1NkQkIyR1hiSDl6VnFGOTFGMHNfdGQzTWt2eldQNzZFdDBFZGZidWZRSUE?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
-    },
-    {
-     "title": "3.75 lakh SBI customer records stolen in data breach, Maharashtra Cyber arrests Keralam student accused o",
-     "date": "2026-12-11",
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjA0c3hVdDRjNVpqeEpPWlZleU9MVF9tY2k2c0ZjQVRVbWo3eERVZjlJaEhrTHlYU3pjSEkwcjBBZzVSLTA4ZTJkMHZpemZNdUV6d3o1N2hfMmliRkMxTUxkY05oYV9jenRzQlplZ2UxbkpGc0c5Q2RXS2k4Mkl5WlNWWHM2OWRMdzgxWHpJLXpwQzc4QWN3cE92c3d0Qi04bVFLYkZEbHFjOG94VVpScVlxcVZlS1hDMW9yWURLV2xTMGxVek5ueWJmdTBTdF9TLVYtX0x4QTMtMzl3X1JuTVYxYjZvVEdjMG16c0VfaUk1RXRPbFdZb1pFM0tUMjZPOVFVU0RmU0VvRTdxZ3ZrWmZ1MHlndWlGX29PQm9CcEZZWENjNE1CbTB1dWxrZm5peUwwaHFxTFlrLWV40gHCAkFVX3lxTE9OQUxVYUhDd2pyY1lIX3dHRUJxR2FCbFUzWTJRLXp0RDVsVWtkX3dxMzlDajlodnQwYjlUZlgwVGxYbUNzYkNLT2R6UjJyOHZGaHNGdUVabTk2WWx2a2FyWU1zRTVZZWVBN2J2a2Zra042d1JObjJrVElqY2tOcGZMaGdNZ0x6Vl9MN3BnVEpfU2xaZ0F0TjBTaU9wRnMxU2YtOXQ1RlJQTWNXSmNBbW1FN0xhZzg2SklrOHBGXzJjV0tqWnYxeG1leXNUVW9waVI0VVM3WmtpRUJ4M1U0YWdhV0phaXdtbXlIMXVBYnh1MV9rQW9nRUlRSDJfRU5jU25LRWRHUGRHaGxFNmM1T2lrSzNSclJqVDJ1YVQyTVh6WC1JR2ZTYktkZEpkd1gwU1pNejZkTHg2ZUM2Z1ZsdlVyZVE?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
     }
    ]
   },
@@ -105,26 +105,26 @@
    "lon": -2,
    "incidents": [
     {
-     "title": "Britain’s nuclear agency suffers breach in cybersecurity incident",
-     "date": "2026-12-12",
-     "source": "The Independent",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVi1ZWFRicGxKbm8zMHRjZy1EbUJSRzVxMkpvRi0tRmdieFZYd3JlNE14bGJWbzhmT0dnRTZoWlRFUWRfdjdYclFEYWR5SDhESDNKWkFrcFFwV2tOMFhRdlhqSUh3NHpvdnUzWDJfaWx3MW5fMjVlTWZDSzBKMGdRRUdJanBDRGJLREVxTWJ0VXZMYzFjejhKckpScF92cVZfQ2FJS01oNTRvbVlI?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
-    },
-    {
-     "title": "Cyberattack Hits UK Atomic Energy Authority, Microsoft Services Shut Down",
-     "date": "2026-12-12",
-     "source": "www.trendingtopics.eu",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0weG9sX00tX1lHUF9nYTlUem5zY3ZhWWRlVUlCT2FnLUljcERzOEFOQWltZkxxUGZVbVI5bjVLRlMwcUpFY0R1cTA5WV9jNElXeFlQb0V5TzIzajZsaHpmYWJfUXBuRGdxdkVuWHRFRXlaUnpKbjRrczV0Z1Y?oc=5",
+     "title": "What happened when a cyber attack took major UK retailer offline for weeks?",
+     "date": "2026-12-13",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjcteFNCTjR5MG53eXh2X0FlVU1mN1ZtVkJ6VGxuNVlTdEFLaWdLMVZpMGdDN3Y2ZnVveE45a1JudENxd2tMVm1CSlROUW5EQzBfdmZmQkUyVmpWamphMEVzbnJyYjFFMU5waW5xZ0pINDM5QlExdGowWjdCVGhMeURLbEw2M1pLQml0eWh3Mzc4ak55cHI4Qw?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "UK Government issues passport update following international data breach",
+     "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime",
      "date": "2026-12-12",
-     "source": "The National Scot",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmMtM1ZtRVotaENQczVKbFAzc2NYMDA1MGhJNWJrY3lZQVBFSF92TXJaZWUwSWROMndaOUc3amhRY3pYQi1aVnd4MEV0QzNjWDJZV2cwenZqcEY1QlNrTEowT1d4cWJGYTB6UF9udHBKQWtUajRrdm1wNzBpVW1tVExuUzd3dkNnZVY3NUF4bw?oc=5",
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5",
+     "technique": "Exploit Public-Facing Application",
+     "attack": "T1190"
+    },
+    {
+     "title": "Britain’s nuclear agency suffers breach in cybersecurity incident",
+     "date": "2026-12-12",
+     "source": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVi1ZWFRicGxKbm8zMHRjZy1EbUJSRzVxMkpvRi0tRmdieFZYd3JlNE14bGJWbzhmT0dnRTZoWlRFUWRfdjdYclFEYWR5SDhESDNKWkFrcFFwV2tOMFhRdlhqSUh3NHpvdnUzWDJfaWx3MW5fMjVlTWZDSzBKMGdRRUdJanBDRGJLREVxTWJ0VXZMYzFjejhKckpScF92cVZfQ2FJS01oNTRvbVlI?oc=5",
      "technique": "Exfiltration (vector not disclosed)",
      "attack": "T1041"
     }
@@ -137,26 +137,26 @@
    "lon": 90,
    "incidents": [
     {
-     "title": "Russian Security Council Proposes Joint Exercises to Repel Cyberattacks With Other Countries",
-     "date": "2026-12-11",
-     "source": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNekpSRU9HNGdFU2VrSFRERG9qMXlBOE42XzVQODFrQ0VVZ2pDTlB5WUNnRjgtLWpqVTR1dUV6WVByN0ZpSjQySUFlQ3I4R0ZVcXpFeHVRQkVZNmlMdVZBdkk4aXh4VnVmUmV6LXU5VUNyN2ptb2ZINkxSaFIyVks5QThrTndaVHhVeWc?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
-    },
-    {
-     "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-     "date": "2026-12-09",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
-    },
-    {
-     "title": "Britain will create an AI-based \"cyber shield\" and ban ransom payments to hackers due to threats from Russia and Iran",
-     "date": "2026-12-09",
+     "title": "Russian hackers claimed to have stolen data belonging to Sandu and another 750,000 Moldovan citizens",
+     "date": "2026-12-13",
      "source": "Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZkdDMWNWOFJ3STJUQ3lhZDYwbXdWQW9INzVBQnpqMURlNE9wNlk4S3pqNHE1b1Z4azJjSDRWWkRuZ2xXLU1XeWVpMkJXWU9FR3JyUWhTQVRHYlBJSlZIb0ZlekVvY3Q1enJXVGl0SzlUcmR0Vk9KSGlYeGcyREtoTy1JNGRRTUJjQ0RIaWJPM3dyaklTZ292Y3RuQnFucVFGcUZnSjUzQ0xvMEhXSm1SMVRXM1hiTXBoa29hR3RfeWhSNktfX3F2Wk9yTC0tR1dUX3ZJVtIB0wFBVV95cUxNN0ZuSXRLZFZ3RzM0NV8tWVdid3hmSnB5NmRrNUg3NnU2SldvNFJVMTNpSERCNzNQOXBKMjNfTUNzT1BmYjM0bHJmdDY0QU1Rc0dLa0lFWTU3cFNKR3g1R2R5VFEwcXNMXzcyT214V3BRUWlVSGduQlN3Unhpa3lWUVFjZ2NUNjlFRm80VXphNDRuaDE4ckgyZTY3OXlPWk02OWZuVC1aekNzcmxER2ljdTNqLUtCSmp1TnNyVC0xVWl5YnE4RGtMTVkzekl6VW1YVktF?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWdWckxDOEFNdGw1NUd6N09KaUliei12QnFMOEVERFRWX1p2R0paRm45X1pMbGRHOXQ5cmdVb1pyMnI5MXBoY1daUU1TRGtIQzBhVnlRNHpENnB0bC1XU1lmTExwX08tdjZzdzFvcHVVd1RLR0Z4VjRkNm16UDN2bnNCSk1GaXR3QU11enNPanNUMF9rZjNsQjNqUjlVX1J1Q2RONlctNDhqUXhHTmxVMG5HeWZHM1JwQUVma09hQdIBvgFBVV95cUxPUEstMmVPSDB4bjNDWUR4OHBTQ3F3NWp6UXhHQVN2Z2k3enh5N2w5OXI4ejVOUjhaTFJjYVZmWUxQZnA5WXpvbkZCTlY0SGhaS0xGTkEzZVJGR21BX2RscjRPclZ4SEhmYlpOTnhPYXlQQ0h2bGViOGZtcVVqOU55ZWlqNkozbF9xWWhod25uZ2diT3VuTjN4b2llT0wxR0dJdWFyS0tETE94UGhlLXJfXzFCVVpTYmhQVjl6SHJn?oc=5",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
+    },
+    {
+     "title": "Pro-Russian Hackers Accused of Tampering With Chlorine Controls at Dutch Children's Water Park",
+     "date": "2026-12-12",
+     "source": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUXRtam9yV0pwak1rTS1iU3ppNlpmRzQza1M2Y3JCSjVHYld1SEo2NWc5MlJMMkZEX2xIRnNRd2h1bGs5TjA2QlBBMWk3NUNPZWxMRHEycFFPQ3ZhQTNXd2U5ZnNpb19Sc3o3UW9Oc19WdlhwNmVLWW90bFc2T2c2ZGp4bmR6RF9JbDQ0ZFhBV3MteW9wODNDeDFYbTZZMlIwVjJENlhaZkEwRHBlMVd2ZDg0bi1haHRpZXlKUmZCM1JfVERaWmgzdzROSTNtRHhQUlhoaGZZTDBSWUwwbmpV0gHkAUFVX3lxTE9JdzBpajhFdDhnWm02RnVnUjN1cFBxSG1rV1M2ek9OSzFFUDk3Z3dlZ2tETEtQcFFNV090RkpuQy1NSFhjUWVvZUdMUjRKQ0FWeEdvVHVLbmhtYnVtNXZkWkZaZ0xhWU4xbURFNjEwNUhfX3pIU19VRDU3cHVfOVdBNTEzUE94bW1rd3JlOHM1QnNjZ1JWbGhmeDAwVmdnMnF4c0pESEVqTy1jcXBpS0VmZ0x3dFE2NGZhUlB5TklDVFZwUzdYUzlsY0QtZXFHMWk5blBsTFZZblN3b0JFV2JtQzdUdA?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "UK jams satellites and launches cyberattacks into Russia: Report",
+     "date": "2026-12-12",
+     "source": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjg1N1pHbzBJOEFESi1TZlFHMFE0aVlVcU04czBGeUcyZUtTYVJPREJYeFB0djFuYlFrbmFwZE9HYU5Bc0Y4SzN2UjNuLVNZQlBFYkxfdWYtY2ZCWUVXeWNHclprRHRqejFvTFJHUEN0UXNWZVNoSVRVbG8taGYyVlN5WkY0RzRZYXo3M1J3NkltY1hjQW5yRlJnR2t5d1cxVEpkSXFzMHlJX2c?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     }
@@ -169,28 +169,28 @@
    "lon": 104,
    "incidents": [
     {
-     "title": "China-linked hackers breach PH telcos in AI-driven espionage campaign",
-     "date": "2026-12-12",
-     "source": "Newsbytes.PH",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVVSdHpVY1JPRDdWWEN0aVYzdXVyT3FJdU9Vdm4xUGN1M2xlaHdkeXpVUjNOdlJCdHFFUmJoQ2o4SEJaSTVELTFOeDI3VnRQa2UzOUd6c3k0NE9STWVLVWVzMU1vSVdySDhVWGpuUFdjWHRzT1FFNzJMRktZcVhBelJVS0Z5SGFQdnBMUS1wYnRiVDVQaWo5RzhtZWJ5UC1zWXdmQw?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
+     "title": "China-linked hackers gave AI agents the night shift, CrowdStrike says",
+     "date": "2026-12-13",
+     "source": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1sSHJrV3RjdVA2VTluVzJ2Q2VoX19MV25RaUZXMUJMTFp0clVJZVlGSkVzUkZJekVzdkZXckJ1T1FNQQ?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     },
     {
-     "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
-     "date": "2026-12-11",
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHMwNHp6NjhPSUlXQjR5MGZPUFA4UW5RcGFwZmxUYXk2cVlUb09ubUFmcFRqX1QyaElDMGVZUG02WlhXcTdKQ0Z0OFVhaTk3WU9WamEwSmNDQmNZeTd4dGhwQ1hUaHl6a1VRX2hFQ1lIZWRyLW4xdHlSemc5X1h0QU5FaUVJSGhTZDNqckJ4MUQxMGloLUZOem9yeWNHNktfS2c?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
-    },
-    {
-     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-     "date": "2026-12-11",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "title": "China-Linked Hackers Exploit Nepal Floods, Compromise Indian Government Websites",
+     "date": "2026-12-13",
+     "source": "The 420.in",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UbU84MGpPaTFEcGgtM3dxdFlINkt6cWZ3YndOS3N5MnpLX2oyVE9XRFpoanNiRmg4Y3RYUlVXb2VEb25MbE85M0hLQklZNE5IU2o4c2JSNlY2YXVGNGhKbHJ3TjhWNVl2d3Y5Yzh3?oc=5",
      "technique": "Exploit Public-Facing Application",
      "attack": "T1190"
+    },
+    {
+     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+     "date": "2026-12-13",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+     "technique": "Phishing",
+     "attack": "T1566"
     }
    ]
   },
@@ -225,26 +225,26 @@
    "lon": 10,
    "incidents": [
     {
-     "title": "Ukrainian Missile-Drone Maker Faces Cyberattacks and Surveillance at Its Facilities in Germany",
-     "date": "2026-12-12",
-     "source": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVZnVmkxNHZkalJyQjd4V1dFd3V6Q0h2QllHRE11UENrZDBVam4tcC12TzJwWTFJTXhscTJYWUd4SGE5STB0X245Vk84RjkwNlRjT2NVUjlxMzcwbGlRckJxZzZLWDYwcHNGd2JqV25XSWdZVkhTME5SdGtMN0pQZWJ5REdJNzBNRDRBaEdxWnlJZzJtWDlPZzM2NmRrSkdqbFBNZUxScWZ4Vk9ZTGZBY0hWNnp5dU0tSVozZzcyRmhEWEV1NDluWG04YlM?oc=5",
+     "title": "German Plant Producing Ukrainian ‘Bars’ Jet Drones Hit by Cyberattack and Surveillance",
+     "date": "2026-12-13",
+     "source": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xSUM0T3huZ0NIZTdBY3ctc0RRSTd4bGc5aUJPR1lvaEhGdTIybmpDbkl4ekVIMlUwYWZQb1A3dHRISmVzN3dHeXJfbw?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "German Police Seize Chaos Ransomware Leak Sites, Link Group to BlackSuit",
-     "date": "2026-12-12",
-     "source": "UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdFZuR0s0Ulg5T3NjMnE0VDdreU5ZNW5wczZzMWpBOUNINGdpWkhjRDVsa05nNml3WVdDNFJNZDVnM0p2RnBJSG1vQW1SYkttUGQ2Vl9XT1ZKRjk1Qlh6LUpiTEJFclRIREdlUXF1REM0QzBBcnBaNWZoelhwZFlVTXVNQ2pLc1BONUJZYUZUWko0eE8yakRPeEJ1SWlfSXZEWVJZVjFfZzhCNkJMcmtkNnFDSzJ0ODVibW5RdzlSTzI0V05tQ0htZUYzSXM2WHhtWGRmanRfTGNaZw?oc=5",
-     "technique": "Data Encrypted for Impact (ransomware)",
-     "attack": "T1486"
+     "title": "Bars Missile-Drone Maker Hit By Phishing, Surveillance In Germany",
+     "date": "2026-12-13",
+     "source": "DroneXL",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSks5OElBcDdHMmRRNlZqV0FVZG5CVnFBQURMT01rejZfOE1LQmo3Mzh5NHlkVFZXekRMY1c5Mm5EZ295Z2tsdHJ2WnktelE3dXNJbUw3Z21mdmxBdWFOUW1XNTRkMGZYaS1sZzQzSTRJbEVMYkpjTEU5WTREdndKQWNZemtLb0J6d0dTeTlR?oc=5",
+     "technique": "Phishing",
+     "attack": "T1566"
     },
     {
-     "title": "German police say they seized Chaos ransomware’s leak and extortion sites",
-     "date": "2026-12-11",
-     "source": "Digg",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBOZ2pGcnhYQ2tIaUFTTTdGZ0pJbF8zQlYtMHBGV1pib1poQmhYaEwwWExhYUVQbzJVQk5JU2U1UXMyR201?oc=5",
+     "title": "German Police Monitored Chaos Ransomware for 16 Months Before Seizing Its Sites · cyber.hendryadrian.com",
+     "date": "2026-12-13",
+     "source": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE91a1VKWlg1NF90bXNyME5WcGUyRlNXU0RDYXJoMW9KZGNoaGlKYllsTTdtcllnMkRuZ0tv?oc=5",
      "technique": "Data Encrypted for Impact (ransomware)",
      "attack": "T1486"
     }
@@ -273,10 +273,10 @@
      "attack": "TA0001"
     },
     {
-     "title": "Corporate Australia scrambles to defend itself amid cyberattacks",
+     "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
      "date": "2026-12-11",
-     "source": "AFR",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcW42b1BlbTBSN040T09VS3BZVUtUdlZiemlsbDlWSE9YVjgwWFRsSjlCOUp6cnF4cTVNYVR1YVRoQ3FUT0FRNEVjZDZvSjlyblBYTzdZb1F5NmgtZVJaRXUwd0hPbEZOQVQzV3NZdTNqazdqWDEwZHNYaU0ySjZ3Sy14b0gwenQ2UXpDdWZfcWltVDNfVnJqU1RCQ0hVbTlsYUw4X2EtYmUtME95SGphd3lZY1duUzNmZjNJeG9DZU92YlI4SkFBUA?oc=5",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     }
