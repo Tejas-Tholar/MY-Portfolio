@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "note": "Auto-collected from public news RSS (last 14 days). Summaries and ATT&CK IDs by Gemini — best-fit mappings of the public reports, not attributions.",
  "places": [
   {
@@ -9,28 +9,28 @@
    "lon": 79,
    "incidents": [
     {
-     "title": "Pune couple arrested in ₹92.5-crore Bank of Maharashtra cyber fraud case; cash, cards seized | India News",
-     "date": "2026-12-27",
-     "source": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnlNdFVQdWw4OFF4YUc2SnpBaUE4NmZFd3RuLUVfNmI3cVpPZXZCOUJWQU9rSk5mWHNyOHZfb2xWV1FnVjQzZmNqWk45S1NmYzRIbm9JZVZsWVh3eGpzS2xlWVZyTy0yMkJveEwxVnlMc3h3b1FORXVzMDFaZVdFSnJ4NjFlbjBuaXZqcWpIdk53a0JCTnZUSi1PVmtsa2pmUmNQam4xdTg3Wk5vZmJTVGJzZUVpLVJqOFRaci1nbnJEMjRsc2dFbFVxYXlPOU1HQ1HSAdcBQVVfeXFMTjBTZWRLelhpV3R3TzctdEtBbVN6dGZ3NjVJVk9YQTJjb0trWDZpc0JyTkJZYWlzYkNaU1dXZ2JWRmgtbHpfcEJkdHA1dDcxUkVXc0xWWGFRelFyZ0tXajFjY2VwQ3JIcnZPaldKcWFxSGF5Y19rWUNkeXRIRVpEWUl5ejZoM2xrT2tSQzEyb1FkZGZDTnYxOHZOTDRrNnpvYms4cDRGU0NZOGdaS3FidnI4VmdJa3oxdkNZTHhHa0hxVjF1Y2RtQlhhLXo1R25yTFUxekxaSWs?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
-    },
-    {
-     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
-     "date": "2026-12-26",
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+     "title": "Video | Cyberattack On Banks | SBI, Axis, Bank Of India Among Banks Hit By Cyberattacks: What's Going On?",
+     "date": "2026-12-28",
+     "source": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG1HaEhXZUlKU3M3NXRmcEtZdERlODB3Ynhvc2NwelZjSEo0QzFXNDQtNHo1MV9aUFVkZEN5LTd0NDFqbDFrSlJiSmdLaTdPeFRFNVZYN0h3UVFpZGszdkFCdDVRbFRDRm1ETndaeTkxYk5TcGFoY2NWWFpFYkxzdVFkV0VkWGJXYnJmUUdyY2JVOGpoVFlWUW8wY1hQaGRMb3BfSWdWSERIOTNwallhTWVydF9PcVNDbEFVYlFjWkpyQ3Yy?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "Steamhouse India Identifies And Deals With Attempted Data Breach",
-     "date": "2026-12-25",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEk2dzMyWndjSERSV09OVEJJaTdfcnhjc3ZoTjhSZUVVYWpZS2NCSUVDblJGcWdiOS1JdjhuSEotRHlxU1JaNmRCLUZsVnRfZjBzN0xaOFFhOWxkY2VmV1EzdXBTdDhUbDhZcUxaUDVhcTdwamhqUWw1S0pOTTRRdFVuVzNxUnMxTXNZY3lhUGZhczM2NXl0ZkV6ekd5U3h3UVJiajdFeDV6SFJNQVhEdFVfbWhMQllvbDdoQXlOQmlwaFZXNHo1RjQ5RkduSEU?oc=5",
+     "title": "Bank of India shares fall 5% after cyber incident after likely data breach",
+     "date": "2026-12-28",
+     "source": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnN3RDRKdks0bEFXTFdoMnZUY3hrTzRHTnM0QlMyM05QU2VUUXBhQlkwR01MWjRFeWU1dE54SHE4NUNIZzdNY3RIOTZleFNmdl9uanMzUDhiLTVrLVpaTTVtUWVNM2NibUtzNzFhMkxQaEVEZU9UMzltV25XT296MTdiOXp3Uk9LNWNHZFVSLUJkTVlIcTJiaFNzb1MwN3laRWIzQU5HZEdUMGxmV3NhYk5qZ1ZkZ1BZaGhzLTJ6X3ZQTTZKT1Nja0NUbmg0V2RZQ2ZLT9IB2gFBVV95cUxQcGZrbzIxbDdpSXA3cGRYdW9pOGg2X0MwMDYwVW92enJHWGNzNDdsZS1rc3h2YldXOEJUd1lmNklHT2VoOW9BQ21nQ0ZHdk5qYjB2dVpiRENFNjR4SnZQQy1reFo4UGdwTUREMjlLOV91ZGxOTi1uOGxlVEl6X1ZhRFBlNHA5LXNrbVBYNDF2TV95OEE0UWFWbHJVSG5JYTFoOHFoR3QtUTFTaXc3OG9sRTJPczB1SGpmMG9RZWJRcnBBMDBDWlhXd1pwVUtSeVZJN0xIRE5LeFBOQQ?oc=5",
      "technique": "Exfiltration (vector not disclosed)",
      "attack": "T1041"
+    },
+    {
+     "title": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
+     "date": "2026-12-28",
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNb2N6S0VEMklLcGRzNXozYS02NktwekpkYVRvemZ4b0NRV3A0anZLSmFnLU1KRHNRVzJ1QWRmb3dNR0JWQ3lJck02LUYzMnRwZ040WTlVUUlTTzA0RmpPdzdEUy1iVERJbTU5WGFDTTJxYVVDc1JubmZhTjlwYmplX3pDZ0dxOERWVjNPVDJOdnIwb3J1VTJOejBiRDJGWmJtS25JclN1WFBXaVg1NXI4M0JkOWxKbTI0Q1VhMWMtSUhpeGhZcXE3aENjNi1wTGVPRGVxdi1kYkxCdXVFYS05OXYzOUZudEpRcm42YXMxcTJTbnB2Z3dGMGE0NGNCVjlwSUpYX3JwbkREMlZmOFB0N3FsR2s0d9IBmwJBVV95cUxPNTB0OFNjZ0Y0cDEycmQ4NHpJRlk4TDhVS2luU3VLbU50Q0NEWmZGX2stSFVmX2gzaUhWRkR2bnJUcFluelRTZ3RfQzZBd0FCVkNWV1pHMlVTSElIbnVXMW01YWRJVHZwWlEyanJPSWhtSXR3SzNqV2hGYjlkYjBGU1BBUmZrZmQ1OUxpQnBmaUtqZG00VU1ZeS1WUTNsbUFibzNPbU1GQ0F0YW9ucjlUNHJ0a0otbU5teVBIMFF0OF9ZdHZSOHo3RVg2R3NjbUJJZEw0aWg0VHZFSUVONnIyNVVVcmxFVnJNeTZieGdUZ0tfSzBnRXpWVUZ2a0ZrTEhSVXNGN2ZBaW4waVpRMUw5RzdzWFJZN2owTGRB?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
     }
    ]
   },
@@ -41,26 +41,26 @@
    "lon": 72.8777,
    "incidents": [
     {
-     "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
-     "date": "2026-12-27",
-     "source": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXJwRXBkRXVpc2tHQUdSR2NuSVdWU1A4aEFNRGQ3aV9xZjdBY0FLMmliSXBCNWx6eUkza0Vhcm8yRlNoNjJ4bjgzbERwR3kwRzhENmdvcG05aG1ZUnd0bnFqSmpQaElfWFZRMU5HenhqTWNXcklNWDU2Q2ZGdUdsaEsycnF1ZGF4RW93djlyYlhiUGZqckxCOEhRX3d6ZWJsSUkta2tlMElIRkZLNTJScENBQTJOQjhmckdFbFdWLUZ2QmJhQXFVYWk1Zk5ITGtId0JaY1lyVVlEN0RYZEpSZXlKVkRDYmdrR3JNU1BUd9IB9gFBVV95cUxORmJENDZQVXRxXzc0ZDVWY2dfNnhZUHFZZmlRWXR3dFZwNzM5X3kwb3BDUjBwQWNQQ1N1UVo4bG53SWEzTTBxZVVwM0RmTWU5VXNxN3Nmb0laQ2QyUVE0eGQ0TGl5Y09kV3FOckZrOTNhUk1FVEJzSVFBR1B1SWc5eUhzWjhWNTNPcnRHaGtHV2RsMGNXVms0dlRLQ2UtMXpXWHNqSGRNMEZic3VmREl3Y0M5Nzk5TVllT3NIQ0VoLUVOVHJVdU9nU0FDQVZkNUw5ZHp6bUNNQV9lVGJqYVE5Q20tcGNhaVRkbWZjM0RlMG1NUkxDeGc?oc=5",
+     "title": "Police arrest couple in Bank of Maharashtra cyberattack; recover ₹22 crore of ₹92 crore stolen",
+     "date": "2026-12-28",
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeHN0ZExJczlGWVAyQUYxUG5scTk5YVRJeGozSVJ6VnFOZW1zejlvZDlaME9ST004X3FsRnkyS3NfdzdrZS1VZFE1YjRiNkRDWGZ5ZGExLTJRMW9jeGtZTFBSYmVUeXpEdDU0LVotZ2FRQWFudE5vSlZwVndYQVczOTh6NjVNMnhEN2NSWGxqWlE2Wm9iTmc5c3VVMkc0MV8tSV9tRjdIZTNjUGhuQVQ5N0owYlZIVnFYdjNzU2tmYmxYajFJLVNoMnhGZzk4OHkyUG1FeXpDekVRdVR0VFVuN1l4SVFUaTJE0gHvAUFVX3lxTE5DUTZneURSeHZNMGJkYzZEVHNqeHQ3ME9SWDU5alVzaHV0eE5yNEFpanYyQW1yd1dXUWdLbDNvSUZhMWcwVWtLZ19VUWdVa01vc1Z4TUhSTG1LOGhmNHNKLW5LV2Y2ZDB2WGNhUkZ5SUZHR0plSU82MHVpSHR0OU9yek93THhib2pheVRJZkhnQXR4d18yUnVldVU1UjVseGdBSFhPV2dHby1WUGhNbVZMQnJIMXM3dmhkXy1weTdLUEstWmVGRDhndU1ZbU04aTVSTXpWbTFhcE9Rd3JLbVdrUWVQTWlhY2ZKdE84SHZ3?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "Bank of Maharashtra cyber fraud: Couple arrested for allegedly diverting ₹1.30 crore; police trace money trail through mule accounts | India News",
+     "date": "2026-12-28",
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUXE2SV8yVDlzQ19OVDNuc2IyZ1pMUll6bWNKd19PVHVLWFJzbklXS2pmZHJxOXF4Umc1eU43M3hGYkRLbzdwdnVqYTR0TVRoQVBJY3htVENlbVE4ei0zblZfT0J0UkpYRElyUDNMeXRuZUh1aVBGQjdMR2ZuUm95ZUEzdUR3di1VRDdweTBBeG1BTUo5YXZTdmlrbTd1TllpSE9BQlhVMFNKYnlrcHl1UHBoamNEWGFmejd3dmoxdWx4X1FqYVRTZFhpZURsTGZYT015M291WmUyM2FDVzhJREZ1MWxMR2JaTHNUSFhLYy1WQlNEellRM3ZyUFBBa205LUlTd0pXejBKd1QwS0lIR2RDWXdNbkx0c2ZZStIBogJBVV95cUxPV1hfbzA1amZOeGR4T3h2Wlg2dW4zeGRfVDJLblVWR21CeEpGU3hsRUtfbE55UmZfRmpkbG1vakVCSW5oa0Y4bXk2ZzFpOWRFUFZSLVFXVUFBUW5HR1FuRFdTaXk3Q2ZHRnA4S01XdUl4OWtCQ2NneVRVU0FaaUxORDI1bllDNzZKOFNOMF9uLUczb2lxNlZZZ1EtMVpzVHpHb1haYkpVdjc1emoxTjhsbVN1WmlnZnlubXNSQzIwWlYzT3YwUlBmQTFqeFMzY00ydVFwXzdVQVI5QWlIcUxtQ1NsSzAwSUUwbmRpQ0Vaa2dLOWdCU3U2WU82VVJ5UnlqcVd1eW43RGFXZERUNDVPSXJYOWFoU1dKWDI4d0pid3l3dw?oc=5",
      "technique": "Phishing",
      "attack": "T1566"
     },
     {
-     "title": "Rs 92.54 crore, 65,000 bank accounts and a Pune couple: First arrests in Bank of Maharashtra cyber fraud",
+     "title": "BoM cyber fraud: Couple arrested in Pune; cryptocurrency transactions surface during probe",
      "date": "2026-12-27",
-     "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEV3MDFqUDJxeG1fdDM3eW9MdFlQdy1hV3NjQ1lrM0t3M2VpMG91WW9JdUl5QUZlTW9uX2x2T2VySWpnU3IzdjhEVVZhM1VqcFpaMzN1Rno0RkN1emZiR1g1ZWZ0alNMb1g2SzZCYzZrR3pLNFotRGFqeklOeDJIUk4tN1U4Z0FTeC1UMDNqRjRmT2tDWW9rQ3RESkVUQzFtZmNleHNYX1VuaU05WkM0aUp5bkZIZVhoNjJGcFNXVnl2S3FIb2wydnFMZ1RHanBkV3QtS1hwMVhQeEVwY1BIdXpuR1NsVDhESVhidVdYNFnSAfYBQVVfeXFMUGpSOTJQTmYyMzZQUFQ1dHhvQWRXMDd6NHhXSUJ6dUlRNWxEeFZ1dFc3X19KRU9QWkNYRWlfRDZRNGluTkpzWXlSNXA2VTRDcFYycTN6WENpUU0zV1FlZlVtZ0poRWZXVC10dVFkdWpnUkRsaERkSVluTWNpQVBlODdHMTRTaVVRSUlPb2ZoZkFIdXlmNG8zWlZvT2dEUUw5OFRJa29GeFlqLTRteEJjWFhCYU5QLWRDZk5BMWwzbWktdzFELWhNaHNUVVZpT2FQOHduRjAzSWRQd2h4bFJ5c0J1QnlnRnNMQnJQZ0daeThKTEpob2dn?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
-    },
-    {
-     "title": "First arrest in Bank of Maharashtra's ₹92 crore cyber fraud case; couple held in Pune, cash and bank cards seized",
-     "date": "2026-12-27",
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUDhxRjRXV1dMbVc0NUp1VGZVajVzTzF3N0J5QWZwOGk3ZzdZOEZvUFpTWjVaN01HUEhHaE1EVFZHMzVXWE8tZ3RrU1lLQ2U2Nmw4NnBsWDdIYjdFTHRZWUNZZjJHSGl5MDZobmJKdmthc2hoS21CaTdyVF9tdDhmR3VQZGtwUnZHV0dIVFMwNE9aN2FCYzJXR3daVUZ1aWlNYkZuOXBUUUJpYmhMYlloQzQ0czRhemU3Y0pSMm5RRHI0ZF9kTHdQMUYxWkxWZTdmSlhPNUZubHM1bG9nRHQ5bUtGbGkwOVZDeTY00gHwAUFVX3lxTE9hSHNveGhRb3lWQTl3SEcxeDBVYndTTWRONVdwMDI2ZTlwSUw3bXgyeWMyWFhkcHZ5NktmUDl5elVwLS0wSUR3OWtuZ1pENTM1YU1LY0x2TWlsZ3lpOHJid3JoOTh0VFdnNkgwU0NrRFdqbTdLRGZSYWhRN2JtQWp1RVQ3YnVoYWJoaUVGbjlITXFjekJ3bTY0dW5WTUctTXVkQWlIeERQU1Mya043RzFtSWFCY3M5aUF2RVZDWHJJSHYzVTh6OHhfUm11WnViWFE0WE8xZEpIbjBKRUxQWlphSUdaNEhYLWpJd0c4dVlMVg?oc=5",
+     "source": "ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHdqQzE2UlhqSWl3aGwwc1dYZk1OSDd3NG5YUlg2bTc4YkUyQzBockxvcGFHX3pXdVF2MmFhVVN0Y1BmaWxTYmFVTThVZTcteGVpR1dqOFJpNWhhNzJTaW1DQmhHWDk3MF9qREkxTm9LczZfLU9WVEtnV3FsZnRONjlUcS16RHVJbC1hTVlrYjVZR1MzRFA0V3NOZzQtZ2xMc19oalUwRnN4YVI5MWhiWHhPSWtVeE0zYndlcXRSUEfSAcYBQVVfeXFMUHpERW9YWUtqNVZubmtfalRfWFRTaFppN3gtVWZoRWViVWRVbzltZUZtNGZhUDFXQUtCbnN3eVJqbkRiR1doYUVPN190T3RldlM5NGxTdUVScGIxcFFEWXl3c19iMUVKVXMwd21SQ3lCNFZEczk2enNkTmtnVTJDa3ltdzRXZDN0ZTJOU1FTRkVxeWNpeXZTbVgzQ1dVaGN1UnN1UFdiOUV5OXo2ckhJY3RoWnJSbERTSjhKNEJ2ek9UR3JjSjV3?oc=5",
      "technique": "Phishing",
      "attack": "T1566"
     }
@@ -73,20 +73,20 @@
    "lon": -98,
    "incidents": [
     {
+     "title": "Is There a Cyber Attack Today? US Check, Dec. 2026 | GOS",
+     "date": "2026-12-25",
+     "source": "globaloilshock.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakR4bWZtS0xlYWpHclRRQmJDWTZTZUxvYVI5aUtlV3AwWE1PWmpWZmJpYnpaN0xYTE5pcFJ0R3hOWmFtSzlCSXI3RDJlOXF1MUVXUHlhcmpsamFOODZiTG5WY2wtZkhJUnU0Rk1rb0dFUGNwMjRGVlpKRkYtSEVXTFRRMUNUOUM2SzVMYQ?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
      "date": "2026-12-24",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
      "technique": "Exploit Public-Facing Application",
      "attack": "T1190"
-    },
-    {
-     "title": "United States Postal Service investigates potential data breach",
-     "date": "2026-12-23",
-     "source": "SC Media",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2RuLUJFU2lrLUZDWnV5ZC1DTVd6Y3VaMzg2eloxRXN5S2IxNFl0RHR1bWNMc3FZSnpxOGl5VVZ2Zlh0WXRxWkZvWlJscDdaY1FybURidHVFc2hHaWhkNmpDM0xKRk9OdURBZWcxODU0R010NHNxUVlFZExSSFdyaTMzbm1uQ213NkVvVERoLUNMa1dSRzFlcg?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
     },
     {
      "title": "Inside the United States Cybersecurity agency and cyber attack plan | On The Brink with Brian Entin",
@@ -105,28 +105,28 @@
    "lon": -2,
    "incidents": [
     {
-     "title": "Russia hacked GPS of 2,000 British flights",
-     "date": "2026-12-26",
-     "source": "The Telegraph",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3ZBWGE1REJPS1Boanhud2RraU1TMzdMWnQ0aGFzS1BRTkNBb2U3dTJxeHNmQkxGTl80dHFGdGYxNU8tUlF1aGsyclRuZWU4dUFtNmV6blBxNDd4OUgtRmI0WHYxS05rV3dpLTJYdjltS09NR1pkZGlRaDhLQ3dhSFJIa2R3Q2NaODZnU1BRRUd0WTRBYUZRcEw5MXA1clcy?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
+     "title": "Vodafone UK confirms data breach, exposing the info of fewer than 25,000 customers",
+     "date": "2026-12-28",
+     "source": "Neowin",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0pKVnhHdEljZGxFek90WEVJYzdady1vS2xlUXlfMUZyOGdoYkpKbThSX0FVWkNiTnItSmtNeDdBbEFmdDBXSU9aZ29yMF9xQVNVTkVPVDNhUUJ3X1RCekxFQWNhVnVIUUV3eTBQRUV6Z3Z0azJ6Z3dLNXQ3RFNweURucXFlM3E3R1VjdlIyUVYxNVpldVZZdDIzUGFGc3lXNXdTSzZWUHZOQjEtVlE?oc=5",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
     },
     {
-     "title": "UK council hit by cyber attack as residents told to stay ‘vigilant’ after names and mobile numbers accessed",
-     "date": "2026-12-26",
-     "source": "The Sun",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakhmazdvOVRlZHE4RTZzcFRxZTV1R0RHSzBoUVZDbkRsZ3BZYnIxUlBYcDNRLUZaVXZ4Z0p2X0NjbG5ib2xWTXM1eHdvS1Zpam1mWFZVbXBvR01NZUJCXzN5c2dpTVF6Y1NzZW43TllZSEJGQ09USGNhZ3pfbTRxMXdYNzZuS2R6?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
+     "title": "Vodafone confirms data breach affecting thousands of UK customers",
+     "date": "2026-12-27",
+     "source": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTFNoVmZrcnBnWV9UbDdyaThSS1ZEYWJlMU0tSUdXZFZnVmxiTWxqek1NcEtUYU9MbWp6anNVX0VndU1qclNvOFEzSzFfMzZ6eEh3MkJKTUZ6UEkyZndNTnlROFNLbzRZSm1pME1qbU1wVzBGcFdGTVBvSFA1TFFSY2dyTXd6OXl5YS1HMWdIUHA3M2MwN0pDbkpkbw?oc=5",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
     },
     {
-     "title": "Fidelity becomes latest UK firm hit by data breach as customers warned of scam risk",
-     "date": "2026-12-24",
-     "source": "The Independent",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHlta1AtMHduZHN4UlFtTVk5SnJWYlV3OG90MVJSeFptZGFxMkVTU2ZWOVJVY0duQzltdmhRa2dkaWNzMVhoRVNVTjc0N1ZuanFIUTdXWDNqQWpzR04tRWdqVk9OUXZQaGRIQ2toZTNVeXFjWmVGY0dpc3cyVFZtM2NxWTdTTzhVeGtnU191QjZ4RjliRkI0ODNnMkdENnktVnc?oc=5",
-     "technique": "Phishing",
-     "attack": "T1566"
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "date": "2026-12-27",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
     }
    ]
   },
@@ -137,28 +137,28 @@
    "lon": 90,
    "incidents": [
     {
-     "title": "Russia said to have hacked GPS on 2,355 UK flights",
+     "title": "Crossbows instead of assaults – \"ATESH\" hacked a Russian officer's phone and exposed the situation in a brigade awarded by the Kremlin",
+     "date": "2026-12-28",
+     "source": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRi1vV0NvM2FXUmUwaUg5NnRDT1FLeFp6bldjRFR5RGpKT0pEdnFjSVU3NHliZWN4dUdNMzBlWWlMZ3B6cEZmTmJpd296aDNEX3V4bl9VYk5mX1Vtc1o1Q254SGNsZWRadm5wMzdaYnZkdFF5dlY2M3AwTjU4TFpPTVgxS0UzMFIwXzRUVUxsZUQ2a1pUTXNmbVZVa1RwaEtQbEdFdkpqdEgyUDRjYUVMVTB2S0VUTXFVMUpzNWFBT1BqUEEwbXFDczRVRjRxcGNHa0JKYkYtYmRDVlhINmNQVnhIWWhlbzDSAeYBQVVfeXFMT2h5UkhUSmV2ZWZIeTFBSm1iVlF2eURTdU42OVAxYXlrbXJLWXpya2NuS05acTZWNkxIcHlWTkNBamdtODJsS19NYzcxbkpiLXBaYk5lOXlVVDUtUkVlR2FiNUs5RTZIcHhKR0V1UlY2MFo5THBWTmJRN3NrTVZWNWhoRXppdzFhNk5YaW5KNmZESVd3OGpuWU0wSGpMSFdwdkZYaHRwYng1SUgzU2tOMUh4RTFTM0RUeXdfNG1tYkZoaUJsZkRLWUxJTE1mZmZ1SHVDXzYybkFYOW8zYzhCNzNaMExzZnc?oc=5",
+     "technique": "Exfiltration (vector not disclosed)",
+     "attack": "T1041"
+    },
+    {
+     "title": "Putin's GPS War? Russian Hackers Alarm Europe As British Airlines Flag 2,355 'SPOOF' Attacks",
      "date": "2026-12-27",
-     "source": "Breakingthenews.net",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjNPdTJaMEw5VGUxREU5Um1YZVQ3dEgxUFhRM1VYd0Q3UXYzaFRsY1FmMmdFZmhsTzBlZkpOdDNuZEpMbjcxczh4R0NHT3RtbGJrQzlzd1lubWp6eUNBSW9iOTZOWGxjaEFjcWF5QlI5WmlveGQ3RnRwdkhKdENiN0lETDYxTkotdUk1NUVWQmdJdzJ6V3NTYjB3?oc=5",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVzRaS2lpR0lPX0xGdWtpN0tlUlQwUEFaNFdjRm1YdHJmVldMMzdpMm50eFZtcndfRm1LdTBfSDdBRjRqanNhbmZDZEQ0QXU2M01zdW1fX253ZGVOUnQta2tJLWl0ZHAxVk9HM2l5MUYwMnRkMDZsU1RXZzRQSnBpMmRHbExRT09DNE9vM1BmSl84aHY1aG1QRlhOblVGZHJIX1VtMF9tb2xLYjNraFFmSjFBOEV2MG93NXpYbGVkczBUVVdsU09odDE5cHJzdGJIX3dYT25FQjROd1hQb080bkFEMWRIMjE1ZEFlZ1hDZE9BTl91ZUpiN0diOWnSAYICQVVfeXFMTV9uN3R2M0I0NS1PeGhad2RrT25kRUZmdUc5YjFWdFl4QzNoSU0zTGZYUUhjeVAyaUdwYzZKUC1nWTJvYUtBLTUwWEFkelZNX0phS1JZdVpUZzVKUzgyMGtfM3pVU2E0Qkp2eU1uOTBHeXkxRkVvaUtHS2Z0UFhhSXZKOVM3a0FvMW84aS13eEsySkl4a0gzZUFjSjR5Rm1fQlpjdjNDT0themQ2MFZ4UWhpazNPa3d4UnFOQ05uZUJuanBkT0l6QUswMDNGeVU5dEJvLWJheTBiN3NlOEdQTWJzOE9TcjlmbjRXc2pCRjhXRUtoX09qVWFkVm9Sb0dyeU93?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "A cyberattack, a Russian connection, and a lesson for Orlen. An expert assesses the company’s response",
-     "date": "2026-12-26",
-     "source": "Defence24.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbjVjNjBGVlB4b1RQUng1VmNkLXliY1YwOGNudkJ5Y2ViMEJPLV94TU8wOVNVR1dvR1ptZEx0emNNR1hQNTlwenBJVzFxbFIzQVJ4R0FrTE1XRUxwRDFVOWpjQmVISW42NE1rcy1tYkQ3VktaRnplSjJ5MmlYQlZ4ZzZGTFN5c3Vaa3R4RHM4dEZmSVpNa0N2TE40WDRRZzl0Zndxdm5ZVVdLT1B6aGJqb0t0TkxPa1ZLZkVjdXhnVGs4ZFhDeTJaSw?oc=5",
+     "title": "Russia ‘hacked thousands of flights with false GPS locations’",
+     "date": "2026-12-27",
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWM3ckpLbzQ0RUxKWjN0UU5TQ19MdVpESUVJLURoQXVMaHBiMm5SSVpGOG9vaDVrV2gzSDhCeG9oVkhtN29nOU9zeTdYV2JwOUE3V3RHTWwzNVBsNlNqZW94MjEwVzVidktZSTFiS2hwZ0tDVWlWV2JrOE9adXl5bGdUam9sSkxmWmVLaWoxNHVXU1NfRTdTd1djeHViT0xXM1FwWEZaaDk2STNKc3VNSlhNazZCTzNaNDZjV3IyTQ?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
-    },
-    {
-     "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-     "date": "2026-12-23",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-     "technique": "User Execution (malware)",
-     "attack": "T1204"
     }
    ]
   },
@@ -169,26 +169,26 @@
    "lon": 104,
    "incidents": [
     {
-     "title": "AI Hackers Breach China Payment Systems and Drain Millions",
-     "date": "2026-12-27",
-     "source": "Peradaban.id",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiSjEyeDV6RXdqWkVHNUN3N1RRTjFfaW5CZjc1RXQ0U0hmcm54bTFqaWQwYkY4eUlmcDFkWjRZcy1lbUJiZ0NPRndtMU4yVDktSmVObDlpaUJ0aXFTZ3JBV2JHbDlubVZycDZTS2ZwS2g?oc=5",
-     "technique": "Exfiltration (vector not disclosed)",
-     "attack": "T1041"
-    },
-    {
-     "title": "Hackers reportedly used AI to break into 50-plus Chinese payment firms",
-     "date": "2026-12-27",
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYmpyaEdHc085bGxLSEY2blNJWWR6YnRUYXhYNXk1UWZRSUIwd2s5ZUtVaWg1N0doNTBhWEpXUW9mRElVUC1xZnRyN0QzenI0V2JPb29MeDhlTkFKMVlLcFRINzVGR1RKdmF0cWNOQm5OOW55MW1oUXlmNEJYcUFETkdjWjdmU3ZTZTVfMDl0ODBIUi1iX2c?oc=5",
+     "title": "Hackers expand cyberattacks across Asia from China to Japan during holiday weekend",
+     "date": "2026-12-28",
+     "source": "FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR21GZXBocDM0MFpPS1VoVHRBaHpHd0J3RkZGdFZrQTlEZThKZ3JGMmxMVmsyNjg3VDhfYVRiMmNYTzh2TDFLblZXenhBYVBKcGFwLXQta2J4NUd3UGRBRUhmTzdWR3hKRWxjSE5nenhTQm84MHZaYm53blhfUVVXY093dnNlMXNkd3MwYnNIYndSek5WdmxCVnd3MVJQMGh5WlFuSDM0RmNTZHpQMEE?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     },
     {
-     "title": "Hackers use AI to target more than 50 payment firms in China: Report",
-     "date": "2026-12-27",
-     "source": "联合早报",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamtKdm12d1hmaFkxQ3A3NHdfYmFDQ180V0hMd3Bsb1NySUJoVHh0bXluaEVUekN4UVdyS1RzZmlWMXhlWHZEX3NzVnJZR2hmSnd6dEtRSF96anlIT085Ry1RN1IwRzgyelRMWDhLaElRcFQwcVFtby1ob0wybXdBeV80Z1B0QTh0a0ZsRWNKVG1HYUVsWkFVclBLQUY?oc=5",
+     "title": "China warns of crypto mining malware targeting AI developers",
+     "date": "2026-12-28",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkNPSzRQMHZxdnpPZUpFcWVibzVobkhMWUhsZlhNMUpna1BSRUNKUm5CSUI0TUZSY3hPVXdKeGs4R3VZQ20zNHBRb0RxWnFhLTNrdThkSm53YVEyUUZTVlcxTS1HaTF6Zk0za2F0eFpLcGdNZGc1NWJMSTV5WHh6Si1RZHVMaUF5MmRqYkw5UUcyX3NsbFNtemhlMFlwZGZqbF90M254M3hPVy05WHRDcTF0WU9rdHkteVBuVmNkSjBzZw?oc=5",
+     "technique": "User Execution (malware)",
+     "attack": "T1204"
+    },
+    {
+     "title": "AI-Powered Cyberattack Hits China’s Banking Sector, Hackers Target 50 Payment Firms",
+     "date": "2026-12-28",
+     "source": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZkQ4NXZhOVFwclBXQlJ4SGxWcDlDWVBPeG8xd0ZlamFPVTM0TlZzMTQwbi1vOGY4OGFkOVJ1MGxNRlNBdW9Lb08tNDB3aVN5dEJoZlRVQVR5QVFtTWVmUDdNa1BXZFZnSUxrSl9oTUJiTk02VG9UWDJyQVRfb2xvTDhmUDRHV3hIWGZ3dS1SamI0SXlxSUk3a0dzWVZvZFcyR0ZNSko4QnRLRUhxWS04OE5IcGRBQWo5STBBaVVOV3RHQ3ZyR2lHN2t6Y2JNZmJl0gHWAUFVX3lxTFBuTkRFSG5iZUFhTDRrQklPRG9EZGd0SWtLbHRxR3FtUXVackR3c3dpUlQ2TDExb0UwXzZ4TENVQlVEVUJJNXRKQmJRNlQ0Z3NVT0dTRmtCMTZ6LS05SUgtdlFPeEhVRWJoVzJ4dDZyckFkVGlWNjVyZzctQ2c2eGJJcTFLZTFfMmJNX01PN0xPUUE1ZWNQUjJRYlh0UTZtNG5GQ3dfR2lvZmpWazlpX2tRcmRNekxzcEs0NFktSU5YRTdWeUhoVVNDT3Q3TUp1d19QVGc5ZGc?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     }
@@ -225,26 +225,26 @@
    "lon": 10,
    "incidents": [
     {
+     "title": "Germany's Top Hacker Group Reports Cyberattack",
+     "date": "2026-12-28",
+     "source": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZEYxZnFUbFR2RjE0ai1kRWpvUV9ZcVoxdVJCX1VLNldsTDMtTVJERHg0bmVFU3FjWlhIZjRnU3o2VVJkaTBUMmFXTFlTMkgxZDBVVElfN21lbVBLTXktZVpnV1hXcVJjd1BSVEx6NFRVd2tpZFZ0ZHhSOFFtc1k5Sw?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
+     "title": "Germany's leading hacker group CCC was the target of a cyber attack.",
+     "date": "2026-12-27",
+     "source": "Haberler.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc29lcmlEbXFvZnY5Nm1KTFZUWDBfWHp4RllnOEZtRW1TSVhQVkxaWklram9neThldHVReHRPcHRvbUloS0xiMWhVRVlLU1FRTXdoQ0R3Z2FHaGFNMl9xRDU1eHZSQi1ZNk9ENTB2UkZhN085YkNQTllwc0dxUFdteWw2d28yajljWnc?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
+    {
      "title": "Cyberattack on German Financial Services Provider Paycenter Raises Concerns Over Banking Security and Vulnerable Customers",
      "date": "2026-12-26",
      "source": "Tekedia",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemdDSU05Yl9iUnZuVkFQZUJoX0t4ZHdGU0JCN3VRclRqZzFoYkwxQWNBZDlLekZGQ1Nja3l3LW84SU4xSWRMRmJheE9HWUR6bzl1WWdTTGlaNmVwdTRpMDJEeWx4RF8zcEY1SFYyN2VPU1Zzdk9aQ3ZZLUpfY0E1c1MtbzZlYWhJNnFpZGFVYlQ4eC1NcjRDZXVZTHJreTVUQ2JTTDBmdTRmdi1VU2xxaEcycHJxNTlSenJZZ2hKVzdEUEVYU2dpUFFxbWQ5MG5QbUVJb25oX1g4eGtEZWxsTw?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
-    },
-    {
-     "title": "Intersport in Germany: CLUB member data copied in cyberattack",
-     "date": "2026-12-23",
-     "source": "KarloBag.eu",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTNOYTdqcjFWSXJrcmJUd043UE9USXJZTHhRekkwUHlEY25TckpSY0p1T3p5YXdoM2ozdEpZUUtPUWNyTld6NFM4cnBPb1Z6MDN5UzJjTHEwNm5SOGotZEpNY0ZkaTJsajRSdmhwYU92cnJwWGZyZ1dYMG9rOFBzWW8xd2RfRm1pSk9KRTNsRmFhNzJrbExvNzBGRnY4MzU5N2dWWUtUeG9SWmhmZGl5cmg3Q25nY19QMngyd1pn?oc=5",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
-    },
-    {
-     "title": "Cyberattack hits German Academic Exchange Service",
-     "date": "2026-12-21",
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDZHMG5BQmJFWk9yU1lSMUdQS25UR055aGhOU0Y3MG5HbnlFNTR4VGRMNnV1aGZEMTZ1VUs0cmdJdzl1TUlIbkpVZnhDQ2d6NUpoYzhKLXB2cDVIQXNPVXNPS25iWXZOMFlmMmJnZFF1RVFBeTJpTS02WEFOOFJyakYtejdRT0NMaW1Nb0d2aFZNTGRWMks0VUdrRlRQQ3M?oc=5",
      "technique": "Initial Access (vector not disclosed)",
      "attack": "TA0001"
     }
@@ -256,6 +256,14 @@
    "lat": -25,
    "lon": 134,
    "incidents": [
+    {
+     "title": "Some 18K customers impacted in Electrolux cyberattack in Australia | Daily Sabah",
+     "date": "2026-12-27",
+     "source": "Daily Sabah",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODRQY2k3TUlnZjQ1OVB3cGc0LVRzYUFodWVtVDBoTUpFVFlpV1gxUzdLTE1qLS12ZnpLMjB2MkE2LUM2eVc2aG43YVdJS1MzekduVFpmYVpyU2hLaDJzQW03akc5RnprSl9fbDlOUXhaMV9SZDhfMHp4SXpReEVSNFpMaUYtU3drc3UxdFZZWTZWTU9OTkF4TmNDaTAyTWNiajhlSzdMWl9BYTjSAbABQVVfeXFMUGVYUTNYYkFmQmtSdFdJRFJ5NldfYzBNY2RwSE9mYVVnMVR2OVZpV244ZWMtNzcxZzFKYUZFdWJrWEdfREF1OG5BbE9CMDNHcTdJWDNiUThXWGkzN1ktbVBfYURCclZseEhIZkdBNW5id0x2T2pXbXNEdTViUktZWnJiUnBtSkl1MTE4c0hETEc0eWJBTjlzU2VjYmxUSDZPWFo5MklzbFQ5THh0cHVjOEQ?oc=5",
+     "technique": "Initial Access (vector not disclosed)",
+     "attack": "TA0001"
+    },
     {
      "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
      "date": "2026-12-24",
@@ -271,14 +279,6 @@
      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
      "technique": "Network Denial of Service",
      "attack": "T1498"
-    },
-    {
-     "title": "Australian agencies pause online services over holidays to thwart hackers",
-     "date": "2026-12-23",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-     "technique": "Initial Access (vector not disclosed)",
-     "attack": "TA0001"
     }
    ]
   }
